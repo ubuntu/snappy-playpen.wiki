@@ -1,1 +1,0 @@
-# Notes from the Snappy Playpen Kick Off
