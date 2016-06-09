@@ -1,5 +1,7 @@
 # Known issues when snapping
 
+Please add bug numbers where applicable, or links to workarounds you know of.
+
 ## Theming
 
 ### GTK apps
