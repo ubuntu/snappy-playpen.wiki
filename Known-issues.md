@@ -14,3 +14,7 @@ Please add bug numbers where applicable, or links to workarounds you know of.
 ### Qt apps
 
 ## Fonts
+
+## General
+
+- Heroku CLI hangs without `--devmode`: https://bugs.launchpad.net/snappy/+bug/1590221
