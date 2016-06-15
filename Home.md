@@ -9,8 +9,8 @@ Welcome to the snappy-playpen wiki!
 
 ### Work in progress snaps
 ![Fritzing snap](http://i.imgur.com/TPtQrKJ.png)
-- Continued work on GIMP git, by Andy Keech
 - Initial working version of Fritzing, by Will Cooke
+- Continued work on GIMP git, by Andy Keech
 - Initial working version of Sylpheed, by Simon Quigley
 - Started to move Galculator to use a common GTK part
 
