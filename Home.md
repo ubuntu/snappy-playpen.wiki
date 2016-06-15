@@ -2,22 +2,24 @@ Welcome to the snappy-playpen wiki!
 
 ## Second sprint (14th June 2016)
 
-## New snaps
+### New snaps
 - Added Tyrant Unleashed Optimizer, by Christian Ehrhardt
 - Added mpv git build, by Alan Pope
 - Added imagemagick6-stable, by Andy Keech
 
-## Work in progress snaps
+### Work in progress snaps
+![Fritzing snap](http://i.imgur.com/TPtQrKJ.png)
 - Continued work on GIMP git, by Andy Keech
 - Initial working version of Fritzing, by Will Cooke
 - Initial working version of Sylpheed, by Simon Quigley
+- Started to move Galculator to use a common GTK part
 
-## Updated snaps
+### Updated snaps
 - Moved Ristretto to use a common GTK part
 - Moved Leafpad to use a common GTK part
 - Proposed change to GNOME Calculator to use a common GTK part
 
-## General updates
+### General updates
 - Created a reusable wiki part for GTK apps
 
 ## First sprint (7th June 2016)
