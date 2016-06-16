@@ -8,6 +8,9 @@ Welcome to the snappy-playpen wiki!
 - Added imagemagick6-stable, by Andy Keech
 - Added keepassx, by Leo Arias
 - Added consul, by Leo Arias
+- dcos-cli snap, by Leo Arias
+- deis workflow snap, by Leo Arias
+
 
 ### Work in progress snaps
 Some of these snaps still need help, so take a look at the list of [our open PRs](https://github.com/ubuntu/snappy-playpen/pulls) and dive in.
@@ -20,8 +23,6 @@ Some of these snaps still need help, so take a look at the list of [our open PRs
 - Pidgin snap from git, by Simon Quigley
 - TeXworks snap, by Galileo Sartor
 - MATE Desktop snap, by Martin Wimpress
-- dcos-cli snap, by Leo Arias
-- deis workflow snap, by Leo Arias
 
 
 ### Updated snaps
