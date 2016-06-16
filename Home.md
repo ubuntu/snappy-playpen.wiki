@@ -33,6 +33,7 @@ Some of these snaps still need help, so take a look at the list of [our open PRs
 
 
 ### General updates
+- Didier Roche fixed the Travis CI
 - Created a reusable wiki part for GTK apps
 
 ## First sprint (7th June 2016)
