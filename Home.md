@@ -6,19 +6,30 @@ Welcome to the snappy-playpen wiki!
 - Added Tyrant Unleashed Optimizer, by Christian Ehrhardt
 - Added mpv git build, by Alan Pope
 - Added imagemagick6-stable, by Andy Keech
+- Added keepassx, by Leo Arias
+- Added consul, by Leo Arias
 
 ### Work in progress snaps
+Some of these snaps still need help, so take a look at the list of [our open PRs](https://github.com/ubuntu/snappy-playpen/pulls) and dive in.
+
 ![Fritzing snap](http://i.imgur.com/TPtQrKJ.png)
 - Initial working version of Fritzing, by Will Cooke
 - Continued work on GIMP git, by Andy Keech
 - Proposed Imagemagick 7 from Git, by Andy Keech
 - Initial working version of Sylpheed, by Simon Quigley
-- Started to move Galculator to use a common GTK part, by David Planella
+- Pidgin snap from git, by Simon Quigley
+- TeXworks snap, by Galileo Sartor
+- MATE Desktop snap, by Martin Wimpress
+- dcos-cli snap, by Leo Arias
+- deis workflow snap, by Leo Arias
+
 
 ### Updated snaps
-- Moved Ristretto to use a common GTK part
-- Moved Leafpad to use a common GTK part
-- Proposed change to GNOME Calculator to use a common GTK part
+- Moved Ristretto to use a common GTK part (David Planella)
+- Moved Leafpad to use a common GTK part (David Planella)
+- Moved Galculator to use a common GTK part (Simon Quigley)
+- Cleaned and fixed snaps
+
 
 ### General updates
 - Created a reusable wiki part for GTK apps
