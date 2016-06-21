@@ -3,7 +3,7 @@
 ## Third sprint (21st June 2016)
 ### General
 - Made use of https://reviewable.io and drove down the list of reviews down to 0.
-- Updated contributors docs (style guide) and adapted a number of snaps to work with it
+- Updated [contributors docs](https://github.com/ubuntu/snappy-playpen/blob/master/CONTRIBUTING.md) (and add [template directory](https://github.com/ubuntu/snappy-playpen/tree/master/snap-template)) and adapted a number of snaps to work with it
 
 
 
