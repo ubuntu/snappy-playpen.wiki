@@ -1,4 +1,18 @@
-Welcome to the snappy-playpen wiki!
+# Welcome to the snappy-playpen wiki!
+
+## Third sprint (21st June 2016)
+### General
+- Made use of https://reviewable.io and drove down the list of reviews down to 0.
+- Updated contributors docs (style guide) and adapted a number of snaps to work with it
+
+
+
+
+
+
+
+
+
 
 ## Second sprint (14th June 2016)
 
