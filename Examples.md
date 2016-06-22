@@ -11,3 +11,15 @@ These examples make use of customised plugins or plugins which were written comp
 
 
 ## Software languages 
+
+### Go
+
+ * `consul` ([tree](https://github.com/ubuntu/snappy-playpen/tree/master/consul)) uses the `go` plugin and sets a `go-importpath`:
+
+   ```yaml
+   parts:
+     consul:
+       source: https://github.com/hashicorp/consul.git
+       plugin: go
+       go-importpath: github.com/hashicorp/consul
+   ```
