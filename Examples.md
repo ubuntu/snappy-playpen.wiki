@@ -53,6 +53,32 @@ These examples make use of customised plugins or plugins which were written comp
 
 ## Software languages 
 
+### Autotools
+
+ * `ffmpeg` ([tree](https://github.com/ubuntu/snappy-playpen/tree/master/ffmpeg)) uses the `autotools` plugin and sets some `configflags` to be used during the `./configure` part of the build:
+
+   ```yaml
+    parts:
+      ffmpeg:
+        source: git://source.ffmpeg.org/ffmpeg.git
+        plugin: autotools
+        configflags: 
+          - --disable-ffplay
+          - --disable-ffprobe
+          - --disable-ffserver
+          - --enable-gpl
+          - --enable-libass
+          - --enable-libfreetype
+          - --enable-libmp3lame
+          - --enable-libopus
+          - --enable-libtheora
+          - --enable-libvorbis
+          - --enable-libvpx
+          - --enable-libx264
+          - --enable-libx265
+          - --enable-nonfree
+   ```
+
 ### Go
 
  * `consul` ([tree](https://github.com/ubuntu/snappy-playpen/tree/master/consul)) uses the `go` plugin and sets a `go-importpath`:
