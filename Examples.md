@@ -2,6 +2,18 @@
 
 ## Snap techniques
 
+### Pulling the source
+
+ * `dcos-cli` ([tree](https://github.com/ubuntu/snappy-playpen/tree/master/dcos-cli)) uses `git` to pull the source and specifies a specific git tag for the source:
+
+   ```yaml
+   parts:
+     dcos-cli:
+       source: https://github.com/dcos/dcos-cli.git
+       source-tag: 0.4.5
+   ```
+
+
 ### Plugins
 These examples make use of customised plugins or plugins which were written completely from scratch.
 
