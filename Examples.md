@@ -21,6 +21,15 @@
         plugin: autotools
     ```
 
+### Cleaning up
+
+ * `ffmpeg` ([tree](https://github.com/ubuntu/snappy-playpen/tree/master/ffmpeg)) uses the `organize` keyword to move files to a new and more convenient place:
+
+   ```yaml
+    organize:
+      usr/local/bin/: bin/
+   ```
+   Files from `usr/local/bin/` get moved to `bin/`.
 
 
 ### Interfaces
