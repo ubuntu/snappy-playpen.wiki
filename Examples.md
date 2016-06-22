@@ -35,3 +35,16 @@ These examples make use of customised plugins or plugins which were written comp
        plugin: go
        go-importpath: github.com/hashicorp/consul
    ```
+
+### Python
+
+ * `dcos-cli` ([tree](https://github.com/ubuntu/snappy-playpen/tree/master/dcos-cli)) uses the `python3` plugin to build and install the snap from a specific subdirectory (`cli`):
+
+   ```yaml
+   parts:
+     dcos-cli:
+       source: https://github.com/dcos/dcos-cli.git
+       source-tag: 0.4.5
+       source-subdir: cli
+       plugin: python3
+   ```
