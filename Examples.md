@@ -12,7 +12,27 @@
        source: https://github.com/dcos/dcos-cli.git
        source-tag: 0.4.5
    ```
+ * `dosbox` ([tree](https://github.com/ubuntu/snappy-playpen/tree/master/dosbox)) builds from a release tarball:
 
+    ```yaml
+    parts:
+      dosbox:
+        source: http://source.dosbox.com/dosboxsvn.tgz
+        plugin: autotools
+    ```
+
+
+
+### Interfaces
+
+ * `dosbox` ([tree](https://github.com/ubuntu/snappy-playpen/tree/master/dosbox)) uses multiple [interfaces](http://developer.ubuntu.com/snappy/guides/interfaces) for its `dosbox` command:
+
+    ```yaml
+    apps:
+      dosbox:
+        command: dosbox
+        plugs: [network, network-bind, unity7, opengl, home]
+    ```
 
 ### Plugins
 These examples make use of customised plugins or plugins which were written completely from scratch.
