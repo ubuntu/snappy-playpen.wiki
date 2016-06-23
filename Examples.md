@@ -48,7 +48,7 @@
        [...]
  ``` 
   
-### Cleaning up
+### Organising contents and cleaning up
 
  * `ffmpeg` ([tree](https://github.com/ubuntu/snappy-playpen/tree/master/ffmpeg)) uses the `organize` keyword to move files to a new and more convenient place:
 
@@ -60,14 +60,26 @@
  * `leafpad` ([tree](https://github.com/ubuntu/snappy-playpen/tree/master/leafpad)) excludes the files in `usr/share/doc` to reduce filesize.
  
    ```yaml
-   parts:
-     leafpad:
-       source: https://github.com/oluc/leafpad.git
-       plugin: autotools
-       snap:
-         - -usr/share/doc
+    parts:
+      leafpad:
+        source: https://github.com/oluc/leafpad.git
+        plugin: autotools
+        snap:
+          - -usr/share/doc
    ```
    Note the `-` in front of `usr/share/doc` in the `snap` declaration.
+ * `minetest` ([tree](https://github.com/ubuntu/snappy-playpen/tree/master/minetest)) uses globbing in the `copy` plugin to ship all files and directories in `games/minetest_game/`.
+   
+   ```yaml
+    parts:
+      [...]
+      minetestgame:
+        source: https://github.com/minetest/minetest_game.git
+        plugin: copy
+        files:
+          '*': 'games/minetest_game/'
+   ```
+     
 
 
 ### Interfaces
@@ -125,6 +137,21 @@ These examples make use of customised plugins or plugins which were written comp
           - --enable-libx265
           - --enable-nonfree
    ```
+
+### cmake
+
+ * `minetest` ([tree](https://github.com/ubuntu/snappy-playpen/tree/master/minetest)) uses the `cmake` plugin to build the source and specifies `configflags` to pass `-DRUN_IN_PLACE=TRUE` during the build:
+
+   ```yaml
+   parts:
+     [...]
+     minetest:
+       source: https://github.com/minetest/minetest.git
+       plugin: cmake
+       configflags: [-DRUN_IN_PLACE=TRUE]
+     [...]
+   ```
+
 
 ### Go
 
