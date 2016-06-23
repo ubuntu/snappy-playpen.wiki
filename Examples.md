@@ -127,6 +127,19 @@ These examples make use of customised plugins or plugins which were written comp
        go-importpath: github.com/hashicorp/consul
    ```
 
+### Perl
+
+ * `kpcli` ([tree](https://github.com/ubuntu/snappy-playpen/tree/master/kpcli)) makes use of a [custom launcher](https://github.com/ubuntu/snappy-playpen/blob/master/kpcli/run.sh) for launching the perl script `kpcli` is started with:
+   ```yaml
+   parts:
+     [...]
+     launcher:
+       plugin: copy
+       files:
+         run.sh: scripts/run.sh
+   ```
+   The file is copied to `scripts/run.sh`.
+
 ### Python
 
  * `dcos-cli` ([tree](https://github.com/ubuntu/snappy-playpen/tree/master/dcos-cli)) uses the `python3` plugin to build and install the snap from a specific subdirectory (`cli`):
@@ -140,7 +153,7 @@ These examples make use of customised plugins or plugins which were written comp
        plugin: python3
    ```
 
-   ### Desktop apps
+### Desktop apps
 
  * `galculator` ([tree](https://github.com/ubuntu/snappy-playpen/tree/master/galculator)) is a GTK app, which makes use of a launcher especially for things based on GTK. It makes sure that common paths expected on the desktop are respected:
 
