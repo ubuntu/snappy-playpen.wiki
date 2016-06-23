@@ -37,7 +37,17 @@
         dpkg -x gitter_$(VERSION)_amd64.deb $(TMPDIR)
     ```
     So it downloads a `.deb` file and extracts it using `dpkg -x`.
+ * `ìmagemagick-stable` ([tree](https://github.com/ubuntu/snappy-playpen/tree/master/imagemagick-stable)) uses `source-type: tar` to download a tarball from the internet:
 
+ ```yaml
+  parts:
+     imagemagick:
+       source: http://git.imagemagick.org/repos/ImageMagick/repository/archive.tar.bz2?ref=ImageMagick-6
+       source-type: tar
+       plugin: autotools
+       [...]
+ ``` 
+  
 ### Cleaning up
 
  * `ffmpeg` ([tree](https://github.com/ubuntu/snappy-playpen/tree/master/ffmpeg)) uses the `organize` keyword to move files to a new and more convenient place:
