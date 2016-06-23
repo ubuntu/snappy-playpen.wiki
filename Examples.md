@@ -20,6 +20,23 @@
         source: http://source.dosbox.com/dosboxsvn.tgz
         plugin: autotools
     ```
+ * `gitter.im` ([tree](https://github.com/ubuntu/snappy-playpen/tree/master/gitter-im)) just like `galculator` uses the gtk launcher too, but implements a custom downloader to download the source. It defines this in a part called `download`:
+    ```yaml
+    download:
+      source: .
+      plugin: make
+      stage-packages:
+        - wget
+        - dpkg
+    ```
+    This calls the `all` (default) target in the [Makefile](https://github.com/ubuntu/snappy-playpen/blob/master/gitter-im/Makefile), which calls `clean` and `download`, which does this in turn:
+
+    ```makefile
+    download:
+        wget $(URL)/gitter_$(VERSION)_amd64.deb
+        dpkg -x gitter_$(VERSION)_amd64.deb $(TMPDIR)
+    ```
+    So it downloads a `.deb` file and extracts it using `dpkg -x`.
 
 ### Cleaning up
 
@@ -113,7 +130,7 @@ These examples make use of customised plugins or plugins which were written comp
        plugin: python3
    ```
 
-   ### GTK apps
+   ### Desktop apps
 
  * `galculator` ([tree](https://github.com/ubuntu/snappy-playpen/tree/master/galculator)) is a GTK app, which makes use of a launcher especially for things based on GTK. It makes sure that common paths expected on the desktop are respected:
 
@@ -143,4 +160,4 @@ These examples make use of customised plugins or plugins which were written comp
   after: [gtkconf]  
   ``` 
   It uses the `auttools` package to build the source, requires a certain set of `build-packages` to compile, bundles the package specified in `stage-packages` and uses the `gtkconf` [wiki part](https://wiki.ubuntu.com/Snappy/Parts). This means that the wiki is parsed and the relevant part added to the build. In our case it will pull David's [gtk launcher](https://github.com/dplanella/gtkconf/).
- - 
+ 
