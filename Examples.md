@@ -60,7 +60,7 @@ These examples make use of customised plugins or plugins which were written comp
 
 
 
-## Software languages 
+## Software languages and frameworks
 
 ### Autotools
 
@@ -112,3 +112,35 @@ These examples make use of customised plugins or plugins which were written comp
        source-subdir: cli
        plugin: python3
    ```
+
+   ### GTK apps
+
+ * `galculator` ([tree](https://github.com/ubuntu/snappy-playpen/tree/master/galculator)) is a GTK app, which makes use of a launcher especially for things based on GTK. It makes sure that common paths expected on the desktop are respected:
+
+  ```yaml
+  parts:
+    galculator:
+      source: https://github.com/galculator/galculator.git
+      plugin: autotools
+      install-via: prefix
+      build-packages:
+        - flex
+        - gettext
+        - intltool
+        - libgtk-3-dev
+        - libpng12-dev
+        - libxml-parser-perl
+      stage-packages:
+        - libglib2.0-0
+        - libgtk-3-0
+        - libpango-1.0-0
+        - libpng12-0
+        - libquadmath0
+        - dconf-gsettings-backend
+        - librsvg2-common
+        - libwmf0.2-7-gtk
+        - libgdk-pixbuf2.0-0
+  after: [gtkconf]  
+  ``` 
+  It uses the `auttools` package to build the source, requires a certain set of `build-packages` to compile, bundles the package specified in `stage-packages` and uses the `gtkconf` [wiki part](https://wiki.ubuntu.com/Snappy/Parts). This means that the wiki is parsed and the relevant part added to the build. In our case it will pull David's [gtk launcher](https://github.com/dplanella/gtkconf/).
+ - 
