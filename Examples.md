@@ -57,6 +57,17 @@
       usr/local/bin/: bin/
    ```
    Files from `usr/local/bin/` get moved to `bin/`.
+ * `leafpad` ([tree](https://github.com/ubuntu/snappy-playpen/tree/master/leafpad)) excludes the files in `usr/share/doc` to reduce filesize.
+ 
+   ```yaml
+   parts:
+     leafpad:
+       source: https://github.com/oluc/leafpad.git
+       plugin: autotools
+       snap:
+         - -usr/share/doc
+   ```
+   Note the `-` in front of `usr/share/doc` in the `snap` declaration.
 
 
 ### Interfaces
