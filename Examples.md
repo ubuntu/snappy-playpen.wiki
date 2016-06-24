@@ -19,7 +19,7 @@
       dosbox:
         source: http://source.dosbox.com/dosboxsvn.tgz
         plugin: autotools
-    ```
+   ```
  * `tinyproxy` ([tree](https://github.com/ubuntu/snappy-playpen/tree/master/tinyproxy)) just uses the contents of the package in the Ubuntu archive for the snap. Here, this is done by combining `stage-packages` with the `nil` plugin, but any plugin support the `stage-packages` keyword.
 
     ```yaml
@@ -118,9 +118,11 @@ These examples make use of customised plugins or plugins which were written comp
 ### Desktop integration
 
  * `dosbox` ([tree](https://github.com/ubuntu/snappy-playpen/tree/master/dosbox)) adds a `.desktop` file and an icon in its `setup/gui` [directory](https://github.com/ubuntu/snappy-playpen/tree/master/dosbox/setup/gui) - they are picked up by the Unity7 environment.
-Note that is refers to an icon named, shipped in `setup/gui` to be picked up by the snap package as well, via: ```
-Icon=${SNAP}/meta/gui/dosbox.png
-```
+Note that is refers to an icon named, shipped in `setup/gui` to be picked up by the snap package as well, via:
+
+   ```
+   Icon=${SNAP}/meta/gui/dosbox.png
+   ```
 
 ## Software languages and frameworks
 
@@ -129,25 +131,25 @@ Icon=${SNAP}/meta/gui/dosbox.png
  * `ffmpeg` ([tree](https://github.com/ubuntu/snappy-playpen/tree/master/ffmpeg)) uses the `autotools` plugin and sets some `configflags` to be used during the `./configure` part of the build:
 
    ```yaml
-    parts:
-      ffmpeg:
-        source: git://source.ffmpeg.org/ffmpeg.git
-        plugin: autotools
-        configflags: 
-          - --disable-ffplay
-          - --disable-ffprobe
-          - --disable-ffserver
-          - --enable-gpl
-          - --enable-libass
-          - --enable-libfreetype
-          - --enable-libmp3lame
-          - --enable-libopus
-          - --enable-libtheora
-          - --enable-libvorbis
-          - --enable-libvpx
-          - --enable-libx264
-          - --enable-libx265
-          - --enable-nonfree
+   parts:
+     ffmpeg:
+       source: git://source.ffmpeg.org/ffmpeg.git
+       plugin: autotools
+       configflags: 
+         - --disable-ffplay
+         - --disable-ffprobe
+         - --disable-ffserver
+         - --enable-gpl
+         - --enable-libass
+         - --enable-libfreetype
+         - --enable-libmp3lame
+         - --enable-libopus
+         - --enable-libtheora
+         - --enable-libvorbis
+         - --enable-libvpx
+         - --enable-libx264
+         - --enable-libx265
+         - --enable-nonfree
    ```
 
 ### cmake
