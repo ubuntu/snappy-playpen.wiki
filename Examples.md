@@ -243,5 +243,5 @@ These examples make use of customised plugins or plugins which were written comp
   /usr/lib/$ARCH/glib-2.0/gio-querymodules
   ```
   In this case `<schema_dir>` is the schema directory in the build directory of your apps.
- * `qcomicbook` ([tree](https://github.com/ubuntu/snappy-playpen/tree/master/qcomicbook) uses the `qt5conf-with-gtk` [wiki part](https://wiki.ubuntu.com/Snappy/Parts) to provide a custom launcher for `qcomicbook`. (This sets up qt5.conf for projects using qml and other qt5 components that need an Ubuntu standard internal path setup by default like the Ubuntu Core Apps.)
+ * `qcomicbook` ([tree](https://github.com/ubuntu/snappy-playpen/tree/master/qcomicbook)) uses the `qt5conf-with-gtk` [wiki part](https://wiki.ubuntu.com/Snappy/Parts) to provide a custom launcher for `qcomicbook`. (This sets up qt5.conf for projects using qml and other qt5 components that need an Ubuntu standard internal path setup by default like the Ubuntu Core Apps.)
  * `smplayer` ([tree](https://github.com/ubuntu/snappy-playpen/tree/master/smplayer) uses the `qt5conf` [wiki part](https://wiki.ubuntu.com/Snappy/Parts) to make use of a common `qt5-launch` launcher.
