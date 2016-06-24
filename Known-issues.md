@@ -16,5 +16,3 @@ Please add bug numbers where applicable, or links to workarounds you know of.
 ## Fonts
 
 ## General
-
-- Heroku CLI hangs without `--devmode`: https://bugs.launchpad.net/snappy/+bug/1590221
