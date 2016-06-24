@@ -191,6 +191,10 @@ These examples make use of customised plugins or plugins which were written comp
        plugin: python3
    ```
 
+### WAF
+
+ * `mpv` ([tree](https://github.com/ubuntu/snappy-playpen/tree/master/mpv)) uses a [custom plugin](https://github.com/ubuntu/snappy-playpen/blob/master/mpv/parts/plugins/x-waf.py) to build and install the relevant files.
+
 ### Desktop apps
 
  * `galculator` ([tree](https://github.com/ubuntu/snappy-playpen/tree/master/galculator)) is a GTK app, which makes use of a launcher especially for things based on GTK. It makes sure that common paths expected on the desktop are respected:
@@ -238,3 +242,4 @@ These examples make use of customised plugins or plugins which were written comp
   /usr/lib/$ARCH/glib-2.0/gio-querymodules
   ```
   In this case `<schema_dir>` is the schema directory in the build directory of your apps.
+ * `qcomicbook` ([tree](https://github.com/ubuntu/snappy-playpen/tree/master/qcomicbook) uses the `qt5conf-with-gtk` [wiki part](https://wiki.ubuntu.com/Snappy/Parts) to provide a custom launcher for `qcomicbook`. (This sets up qt5.conf for projects using qml and other qt5 components that need an Ubuntu standard internal path setup by default like the Ubuntu Core Apps.)
