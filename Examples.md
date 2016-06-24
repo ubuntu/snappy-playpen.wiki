@@ -239,7 +239,7 @@ These examples make use of customised plugins or plugins which were written comp
         - libgdk-pixbuf2.0-0
   after: [gtkconf]  
   ``` 
-   It uses the `auttools` package to build the source, requires a certain set of `build-packages` to compile, bundles the package specified in `stage-packages` and uses the `gtkconf` [wiki part](https://wiki.ubuntu.com/Snappy/Parts). This means that the wiki is parsed and the relevant part added to the build. In our case it will pull David's [gtk launcher](https://github.com/dplanella/gtkconf/).
+   It uses the `autotools` package to build the source, requires a certain set of `build-packages` to compile, bundles the package specified in `stage-packages` and uses the `gtkconf` [wiki part](https://wiki.ubuntu.com/Snappy/Parts). This means that the wiki is parsed and the relevant part added to the build. In our case it will pull David's [gtk launcher](https://github.com/dplanella/gtkconf/).
  * `keepassx` ([tree](https://github.com/ubuntu/snappy-playpen/tree/master/keepassx)) uses the `copy` plugin to generate files read by the GTK desktop environment (`gschemas.compiled` and `giomodule.cache`):
 
   ```yaml
