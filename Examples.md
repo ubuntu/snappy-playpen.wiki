@@ -20,14 +20,22 @@
         source: http://source.dosbox.com/dosboxsvn.tgz
         plugin: autotools
     ```
+ * `tinyproxy` ([tree](https://github.com/ubuntu/snappy-playpen/tree/master/tinyproxy)) just uses the contents of the package in the Ubuntu archive for the snap. Here, this is done by combining `stage-packages` with the `nil` plugin, but any plugin support the `stage-packages` keyword.
+
+    ```yaml
+    parts:
+      server:
+        plugin: nil
+        stage-packages: [tinyproxy]
+      [...]
+    ```
+   The `tinyproxy` package and all its dependencies are pulled from the Ubuntu archive and its contents extracted and put into the snap. The `nil` plugin instructs `snapcraft` to do nothing else.
  * `gitter.im` ([tree](https://github.com/ubuntu/snappy-playpen/tree/master/gitter-im)) just like `galculator` uses the gtk launcher too, but implements a custom downloader to download the source. It defines this in a part called `download`:
     ```yaml
     download:
       source: .
       plugin: make
-      stage-packages:
-        - wget
-        - dpkg
+      stage-packages: [wget, dpkg]
     ```
     This calls the `all` (default) target in the [Makefile](https://github.com/ubuntu/snappy-playpen/blob/master/gitter-im/Makefile), which calls `clean` and `download`, which does this in turn:
 
@@ -47,17 +55,7 @@
         plugin: autotools
         [...]
     ``` 
- * `tinyproxy` ([tree](https://github.com/ubuntu/snappy-playpen/tree/master/tinyproxy)) just uses the contents of the package in the Ubuntu archive for the snap. This is done by combining `stage-packages` with the `nil` plugin.
-
-    ```yaml
-    parts:
-      server:
-        plugin: nil
-        stage-packages: [tinyproxy]
-      [...]
-   ```
-   The `tinyproxy` package is pulled from the Ubuntu archive and its contents extracted and put into the snap. The `nil` plugin instructs `snapcraft` to do nothing else.
- 
+ This is useful when source type autodetection (as you could see above) didn't work for some kind of url.
  
 ### Organising contents and cleaning up
 
@@ -90,7 +88,11 @@
         files:
           '*': 'games/minetest_game/'
    ```
-     
+Copying all files to the root snap directory would be:
+   ```
+        files:
+          '*': '.'
+   ```
 
 
 ### Interfaces
@@ -115,14 +117,10 @@ These examples make use of customised plugins or plugins which were written comp
 
 ### Desktop integration
 
- * `dcos-cli` ([tree](https://github.com/ubuntu/snappy-playpen/tree/master/dcos-cli)) adds a `.desktop` file and an icon in its `setup/gui` [directory](https://github.com/ubuntu/snappy-playpen/tree/master/dosbox/setup/gui) - they are picked up by the Unity7 environment.
-
-
-
-
-
-
-
+ * `dosbox` ([tree](https://github.com/ubuntu/snappy-playpen/tree/master/dosbox)) adds a `.desktop` file and an icon in its `setup/gui` [directory](https://github.com/ubuntu/snappy-playpen/tree/master/dosbox/setup/gui) - they are picked up by the Unity7 environment.
+Note that is refers to an icon named, shipped in `setup/gui` to be picked up by the snap package as well, via: ```
+Icon=${SNAP}/meta/gui/dosbox.png
+```
 
 ## Software languages and frameworks
 
