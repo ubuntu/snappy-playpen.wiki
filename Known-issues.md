@@ -8,7 +8,7 @@ Please add bug numbers where applicable, or links to workarounds you know of.
 - gettext/translations are not working (https://launchpad.net/bugs/1576282)
 - ibus/fcitx integration is not working (https://launchpad.net/bugs/1580463)
 - can't open the documentation browser (https://launchpad.net/bugs/1576296)
-- gsettings settings can't be stored (https://launchpad.net/bugs/1576308)
+- ~~gsettings settings can't be stored (https://launchpad.net/bugs/1576308)~~
 - no support for icons and theme snaps (https://bugs.launchpad.net/snappy/+bug/1582784)
 
 ### Qt apps
