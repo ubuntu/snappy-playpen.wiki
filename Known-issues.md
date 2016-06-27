@@ -10,6 +10,7 @@ Please add bug numbers where applicable, or links to workarounds you know of.
 - can't open the documentation browser (https://launchpad.net/bugs/1576296)
 - ~~gsettings settings can't be stored (https://launchpad.net/bugs/1576308)~~
 - no support for icons and theme snaps (https://bugs.launchpad.net/snappy/+bug/1582784)
+- some files read by the GTK desktop environment (gschemas.compiled and giomodule.cache) need to be created by hand: https://github.com/ubuntu/snappy-playpen/wiki/Examples#desktop-apps
 
 ### Qt apps
 
