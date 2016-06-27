@@ -13,6 +13,7 @@ Please add bug numbers where applicable, or links to workarounds you know of.
 - some files read by the GTK desktop environment (gschemas.compiled and giomodule.cache) need to be created by hand: https://github.com/ubuntu/snappy-playpen/wiki/Examples#desktop-apps
 
 ### Qt apps
+- qt5-conf launched apps cannot specify relative path parameters due to scripts changing directory (https://github.com/sergiusens/qt5conf/issues/3)
 
 ## Fonts
 
