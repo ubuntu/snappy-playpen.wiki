@@ -179,6 +179,10 @@ Note that is refers to an icon named, shipped in `setup/gui` to be picked up by 
        go-importpath: github.com/hashicorp/consul
    ```
 
+### Java
+
+ * `openjdk-demo` ([tree](https://github.com/ubuntu/snappy-playpen/tree/master/openjdk-demo)) demonstrates the file chooser demo from the OpenJDK (using swing + awt) project and uses a [custom launcher](https://github.com/ubuntu/snappy-playpen/blob/master/openjdk-demo/FileChooserDemo.sh) to set the right environment variables.
+
 ### Perl
 
  * `kpcli` ([tree](https://github.com/ubuntu/snappy-playpen/tree/master/kpcli)) makes use of a [custom launcher](https://github.com/ubuntu/snappy-playpen/blob/master/kpcli/run.sh) for launching the perl script `kpcli` is started with:
