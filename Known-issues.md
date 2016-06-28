@@ -18,3 +18,6 @@ Please add bug numbers where applicable, or links to workarounds you know of.
 ## Fonts
 
 ## General
+
+ - extending plugin is hard due to baseplugin not being idemnpotent: https://bugs.launchpad.net/snapcraft/+bug/1595964
+ - General list of desktop issue(https://bugs.launchpad.net/snapcraft/+bug/1595964)
