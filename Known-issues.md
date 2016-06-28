@@ -6,7 +6,9 @@ Please add bug numbers where applicable, or links to workarounds you know of.
 - `pkg-config` does not find libraries from other parts (https://bugs.launchpad.net/snapcraft/+bug/1595243) 
 
 ## Wrappers
-- python shebang broken: https://bugs.launchpad.net/ubuntu/+source/snapcraft/+bug/1594058
+- python shebang broken: 
+ - [bug 1594058](https://bugs.launchpad.net/ubuntu/+source/snapcraft/+bug/1594058)
+ - [attempt at a better wrapper](https://github.com/ubuntu/snappy-playpen/blob/hello-unity/hello-unity/hello-unity.wrapper)
 
 ## Desktop
 
