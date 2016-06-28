@@ -6,6 +6,7 @@ Please add bug numbers where applicable, or links to workarounds you know of.
 - `pkg-config` does not find libraries from other parts (https://bugs.launchpad.net/snapcraft/+bug/1595243) 
 - go: cannot find package (http://paste.ubuntu.com/18025899/)
 - symlinks broken from stage-packages (https://github.com/ubuntu/snappy-playpen/pull/61)
+- Permissions not retained on unpacked zip files with copy plugin. (https://bugs.launchpad.net/ubuntu/+source/snapcraft/+bug/1597008)
 
 ## Wrappers
 - python shebang broken: 
