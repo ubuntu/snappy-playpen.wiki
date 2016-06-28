@@ -2,6 +2,9 @@
 
 Please add bug numbers where applicable, or links to workarounds you know of.
 
+## Building
+- `pkg-config` does not find libraries from other parts (https://bugs.launchpad.net/snapcraft/+bug/1595243) 
+
 ## Theming
 
 ### GTK apps
