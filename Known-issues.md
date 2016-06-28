@@ -5,7 +5,10 @@ Please add bug numbers where applicable, or links to workarounds you know of.
 ## Building
 - `pkg-config` does not find libraries from other parts (https://bugs.launchpad.net/snapcraft/+bug/1595243) 
 
-## Theming
+## Wrappers
+- python shebang broken: https://bugs.launchpad.net/ubuntu/+source/snapcraft/+bug/1594058
+
+## Desktop
 
 ### GTK apps
 - gettext/translations are not working (https://launchpad.net/bugs/1576282)
