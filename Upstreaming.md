@@ -30,9 +30,23 @@ This includes things such as
 
 ### How to submit
 
-The best way is usually to propose this as a pull request, merge proposal or whichever other way the project in question uses to accept patches. Along with the request, you should make sure to refer to http://snapcraft.io/ and talk about the advantages snaps have. Here are a few suggestions:
+If you search for the project name online, you are often going to find it quickly. Some projects live in code hosting sites such as [github.com](https://github.com) or [Launchpad](https://launchpad.net) or [SourceForge](https://sf.net) or on the [gnu project](http://savannah.gnu.org/) site.
+
+Others choose to have their own web sites or are part of bigger projects, such as GNOME, KDE, XFCE, LXDE or others.
+
+The best way is usually to propose this as a pull request, merge proposal or whichever other way the project in question uses to accept patches. If it's not immediately clear from looking at their developer docs, ask some of the project's members first.
+
+
+
+### Getting in touch
+
+Maintain the contact with the upstream. It's great if you can be responsive in the conversation, even if the upstream is not. Be friendly, help fix issues, get help if necessary. If an upstream doesn't react for a longer period of time, you could try asking in their IRC channel (or whichever other real-time chat they use) or on their mailing list (or forum). Again: be friendly, if the upstream is not interested, that's their choice. They all have been maintaining their software for years and might have more pressing things on their agenda.
+
+When you write the inclusion request, you should make sure to refer to http://snapcraft.io/ and talk about the advantages snaps have. Here are a few suggestions:
 
  - Snaps can be installed by millions of users: Ubuntu 16.04 LTS (by default), other distros have `snapd` in their repositories already.
  - Necessary libraries and dependencies can be bundled to give maximum amount of control over the stack.
  - The `.snap` can be built by just running `snapcraft`, publishing it to the store is just a matter of `snapcraft upload <.snap file>`.
  - The store offers multiple release channels (`stable`, which is the default and `beta` and `edge` too).
+
+One thing you might also want to mention is [the publishing procedure](https://developer.ubuntu.com/en/snappy/build-apps/) and [app name registration procedure](https://developer.ubuntu.com/en/blog/2016/06/29/snapcraft-212/). Particularly the latter is important for upstreams to have control over publishing their app.
