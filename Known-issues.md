@@ -21,8 +21,10 @@ Please add bug numbers where applicable, or links to workarounds you know of.
 - can't open the documentation browser ([bug 1576296](https://launchpad.net/bugs/1576296))
 - ~~gsettings settings can't be stored ([bug 1576308](https://launchpad.net/bugs/1576308))~~
 - no support for icons and theme snaps ([bug 1582784](https://bugs.launchpad.net/snappy/+bug/1582784))
-- some files read by the GTK desktop environment (gschemas.compiled and giomodule.cache) need to be created by hand: https://github.com/ubuntu/snappy-playpen/wiki/Examples#desktop-apps
+- some files read by the GTK desktop environment (gschemas.compiled and giomodule.cache) need to be created by hand: [docs](https://github.com/ubuntu/snappy-playpen/wiki/Examples#desktop-apps) ([example](https://github.com/ubuntu/snappy-playpen/tree/master/keepassx))
 - can't connect to session bug (https://github.com/ubuntu/snappy-playpen/pull/74)
+
+
 ### Qt apps
 - qt5-conf launched apps cannot specify relative path parameters due to scripts changing directory (https://github.com/sergiusens/qt5conf/issues/3)
 
