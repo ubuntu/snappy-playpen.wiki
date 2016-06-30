@@ -4,7 +4,7 @@ Please add bug numbers where applicable, or links to workarounds you know of.
 
 ## Building
 - `pkg-config` does not find libraries from other parts ([bug 1595243](https://bugs.launchpad.net/snapcraft/+bug/1595243), [example 1](https://raw.githubusercontent.com/wandrewkeech/snappy-playpen/gimp-git/gimp-git/snapcraft.yaml), [example 2](http://bazaar.launchpad.net/~popey/+junk/kodibroken/view/head:/snapcraft.yaml), [example 3](https://github.com/ubuntu/snappy-playpen/blob/f58d396bff2503cf942d2afad65adbc4b6575192/pantheon-mail/snapcraft.yaml)) 
-- go: cannot find package (http://paste.ubuntu.com/18025899/)
+- go: cannot find package ([error](http://paste.ubuntu.com/18025899/), [example code](https://github.com/elopio/snappy-playpen/tree/cloudfoundry-cli/cloudfoundry-cli))
 - symlinks broken from stage-packages (https://github.com/ubuntu/snappy-playpen/pull/61)
 - Permissions not retained on unpacked zip files with copy plugin. (https://bugs.launchpad.net/ubuntu/+source/snapcraft/+bug/1597008)
 
