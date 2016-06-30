@@ -1,6 +1,16 @@
-# Known issues when snapping
+# Known issues when snapping / running snaps
 
-Please add bug numbers where applicable, or links to workarounds you know of.
+**Note:** Please add bug numbers where applicable, or links to workarounds you know of. In any case make sure you link to an example. This will make understanding the issue much easier.
+
+## General
+
+Links to the upstream bug lists:
+
+- snapcraft: https://bugs.launchpad.net/snapcraft
+- snapd: https://bugs.launchpad.net/snappy
+- snap-confine: https://bugs.launchpad.net/snap-confine
+
+
 
 ## Building
 - `pkg-config` does not find libraries from other parts ([bug 1595243](https://bugs.launchpad.net/snapcraft/+bug/1595243), [example 1](https://raw.githubusercontent.com/wandrewkeech/snappy-playpen/gimp-git/gimp-git/snapcraft.yaml), [example 2](http://bazaar.launchpad.net/~popey/+junk/kodibroken/view/head:/snapcraft.yaml), [example 3](https://github.com/ubuntu/snappy-playpen/blob/f58d396bff2503cf942d2afad65adbc4b6575192/pantheon-mail/snapcraft.yaml)) 
