@@ -26,7 +26,7 @@ Please add bug numbers where applicable, or links to workarounds you know of.
 
 
 ### Qt apps
-- qt5-conf launched apps cannot specify relative path parameters due to scripts changing directory (https://github.com/sergiusens/qt5conf/issues/3)
+- qt5-conf launched apps cannot specify relative path parameters due to scripts changing directory ([bug 1](https://github.com/sergiusens/qt5conf/issues/3), [bug 2](https://github.com/dplanella/qt5conf/issues/5))
 
 ## Fonts
 
