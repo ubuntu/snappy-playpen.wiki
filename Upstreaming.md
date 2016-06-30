@@ -4,8 +4,24 @@ The Snappy Playpen is a fun and research project, but we want the world to benef
 
 ## Tracking our work
 
-| State               | App                | Who        | Requirements | Submitted              |
-| ------------------- | ------------------ | ---------- | ------------ | ---------------------- |
-| PROPOSED            | `moon-buggy`       | sergiusens |              | [moon-buggy PR][mb-pr] |
+| Status              | App              | Who        | Requirements | Link                   | Notes |
+| ------------------- | ---------------- | ---------- | ------------ | ---------------------- | ----- |
+| PROPOSED            | moon-buggy       | sergiusens |              | [moon-buggy PR][mb-pr] |       |
 
 [mb-pr]: https://github.com/seehuhn/moon-buggy/pull/2
+
+For status use one of the following: ACCEPTED (`snapcraft.yaml` accepted in upstream tree), PROPOSED (`snapcraft.yaml` proposed in the upstream tree), NEEDSWORK (if a new interface is needed, or anything is broken along the way).
+
+Whichever status you pick, make sure you add a link to document what's required. If there's multiple bugs in question, make sure you list all of them. We want to use this list to make sure we get common issues fixed together with the `snapcraft`, `snapd` and `snap-confine` developers.
+
+
+## Forwarding your work upstream
+
+We as a team should make sure that if we submit our work upstream that it is production quality, that stuff just works and we can be proud of what we achieved.
+
+The best way is usually to propose this as a pull request, merge proposal or whichever other way the project in question uses to accept patches. Along with the request, you should make sure to refer to http://snapcraft.io/ and talk about the advantages snaps have. Here are a few suggestions:
+
+ - Snaps can be installed by millions of users: Ubuntu 16.04 LTS (by default), other distros have `snapd` in their repositories already.
+ - Necessary libraries and dependencies can be bundled to give maximum amount of control over the stack.
+ - The `.snap` can be built by just running `snapcraft`, publishing it to the store is just a matter of `snapcraft upload <.snap file>`.
+ - The store offers multiple release channels (`stable`, which is the default and `beta` and `edge` too).
