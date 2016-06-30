@@ -24,7 +24,7 @@ We as a team should make sure that if we submit our work upstream that it is pro
 This includes things such as 
 
  - all features work,
- - using the upstream `.desktop` file is used,
+ - the upstream `.desktop` file is used,
  - the icon is present. 
 
 
