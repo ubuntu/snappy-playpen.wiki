@@ -16,7 +16,7 @@ Please add bug numbers where applicable, or links to workarounds you know of.
 ## Desktop
 
 ### GTK apps
-- gettext/translations are not working (https://launchpad.net/bugs/1576282)
+- gettext/translations are not working ([https://launchpad.net/bugs/1576282](bug 1576282))
 - ibus/fcitx integration is not working (https://launchpad.net/bugs/1580463)
 - can't open the documentation browser (https://launchpad.net/bugs/1576296)
 - ~~gsettings settings can't be stored (https://launchpad.net/bugs/1576308)~~
