@@ -17,7 +17,18 @@ Whichever status you pick, make sure you add a link to document what's required.
 
 ## Forwarding your work upstream
 
+### Quality
+
 We as a team should make sure that if we submit our work upstream that it is production quality, that stuff just works and we can be proud of what we achieved.
+
+This includes things such as 
+
+ - all features work,
+ - using the upstream `.desktop` file is used,
+ - the icon is present. 
+
+
+### How to submit
 
 The best way is usually to propose this as a pull request, merge proposal or whichever other way the project in question uses to accept patches. Along with the request, you should make sure to refer to http://snapcraft.io/ and talk about the advantages snaps have. Here are a few suggestions:
 
