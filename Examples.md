@@ -240,22 +240,6 @@ Note that is refers to an icon named, shipped in `setup/gui` to be picked up by 
       after: [desktop/gtk3]
   ``` 
    It uses the `autotools` package to build the source, requires a certain set of `build-packages` to compile, bundles the package specified in `stage-packages` and uses the `desktop/gtk3` part from [the parts ecosystem](http://blog.sergiusens.org/posts/The-Snapcraft-Parts-Ecosystem/). Check out the output of `snapcraft define desktop/gtk3` to get an idea what it does.
- * `keepassx` ([tree](https://github.com/ubuntu/snappy-playpen/tree/master/keepassx)) uses the `copy` plugin to generate files read by the GTK desktop environment (`gschemas.compiled` and `giomodule.cache`):
-
-  ```yaml
-      parts:
-      [...]
-      glibcompiledassets:
-        files:
-          gschemas.compiled: usr/share/glib-2.0/schemas/gschemas.compiled
-          giomodule.cache: usr/lib/x86_64-linux-gnu/gio/modules/giomodule.cache 
-  ```
-  To generate the files simply run:
-
-  ```shell
-  /usr/lib/$ARCH/glib-2.0/glib-compile-schemas <schema_dir>
-  /usr/lib/$ARCH/glib-2.0/gio-querymodules
-  ```
-  In this case `<schema_dir>` is the schema directory in the build directory of your apps.
- * `qcomicbook` ([tree](https://github.com/ubuntu/snappy-playpen/tree/master/qcomicbook)) uses the `qt5conf-with-gtk` [wiki part](https://wiki.ubuntu.com/Snappy/Parts) to provide a custom launcher for `qcomicbook`. (This sets up qt5.conf for projects using qml and other qt5 components that need an Ubuntu standard internal path setup by default like the Ubuntu Core Apps.)
- * `smplayer` ([tree](https://github.com/ubuntu/snappy-playpen/tree/master/smplayer)) uses the `qt5conf` [wiki part](https://wiki.ubuntu.com/Snappy/Parts) to make use of a common `qt5-launch` launcher.
+ * `keepassx` ([tree](https://github.com/ubuntu/snappy-playpen/tree/master/keepassx)) used to ship its own pre-generated cache files, which were read by the GTK desktop environment (`gschemas.compiled` and `giomodule.cache`). This is not required anymore, just use the `gsettings` plug and the `desktop/qt5`part.
+ * `qcomicbook` ([tree](https://github.com/ubuntu/snappy-playpen/tree/master/qcomicbook)) uses the `desktop/qt5` part from the parts ecosystem to provide a custom launcher for `qcomicbook`. (This sets up qt5.conf for projects using qml and other qt5 components that need an Ubuntu standard internal path setup by default like the Ubuntu Core Apps.)
+ * `smplayer` ([tree](https://github.com/ubuntu/snappy-playpen/tree/master/smplayer)) uses the `qt5conf` part from the parts ecosystem to make use of a common `qt5-launch` launcher.
