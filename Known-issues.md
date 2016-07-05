@@ -44,3 +44,6 @@ Links to the upstream bug lists:
 
  - extending plugin is hard due to baseplugin not being idemnpotent: https://bugs.launchpad.net/snapcraft/+bug/1595964
  - General list of desktop issue(https://bugs.launchpad.net/snapcraft/+bug/1595964)
+ - .service files (like thumbler in ristretto):
+   1. aren't accessible `** (ristretto:11165): WARNING **: DBUS-call failed:The name org.freedesktop.thumbnails.Thumbnailer1 was not provided by any .service files`
+   2. can't be shared between snaps
