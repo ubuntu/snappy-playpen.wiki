@@ -57,6 +57,7 @@
     ``` 
  This is useful when source type autodetection (as you could see above) didn't work for some kind of url.
  * For Bazaar projects hosted in Launchpad, you can use the `lp:` shortcut to specify the source repo:
+
     ```yaml
     parts:
       qreator:
