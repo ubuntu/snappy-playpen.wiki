@@ -116,6 +116,13 @@ Copying all files to the root snap directory would be:
     ```
 
 ### Plugins
+
+To create a custom plugin:
+
+1. Create a file named `x-pluginname.py` (replacing pluginname by the actual name of your plugin)
+2. Drop that file under the `parts/plugins` folder relative to the location of `snapcraft.yaml` (create it if it doesn't exist)
+3. Reference your plugin as `plugin: pluginname` in your `snapcraft.yaml`. The `x-` in front of the prefix name allows you to override and avoid conflicts with system-wide plugins with the same name.
+
 These examples make use of customised plugins or plugins which were written completely from scratch.
 
  * `atom` ([tree](https://github.com/ubuntu/snappy-playpen/tree/master/atom)) inherits from the `nodejs` plugin ([upstream version](https://github.com/ubuntu-core/snapcraft/blob/master/snapcraft/plugins/nodejs.py), [derived version](https://github.com/ubuntu/snappy-playpen/blob/master/atom/parts/plugins/x-grunt.py)) which allows passing a `--gruntfile`.
