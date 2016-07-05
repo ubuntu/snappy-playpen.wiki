@@ -232,18 +232,14 @@ Note that is refers to an icon named, shipped in `setup/gui` to be picked up by 
         - libpng12-dev
         - libxml-parser-perl
       stage-packages:
-        - libglib2.0-0
-        - libgtk-3-0
         - libpango-1.0-0
         - libpng12-0
         - libquadmath0
-        - dconf-gsettings-backend
         - librsvg2-common
         - libwmf0.2-7-gtk
-        - libgdk-pixbuf2.0-0
-  after: [gtkconf]  
+      after: [desktop/gtk3]
   ``` 
-   It uses the `autotools` package to build the source, requires a certain set of `build-packages` to compile, bundles the package specified in `stage-packages` and uses the `gtkconf` [wiki part](https://wiki.ubuntu.com/Snappy/Parts). This means that the wiki is parsed and the relevant part added to the build. In our case it will pull David's [gtk launcher](https://github.com/dplanella/gtkconf/).
+   It uses the `autotools` package to build the source, requires a certain set of `build-packages` to compile, bundles the package specified in `stage-packages` and uses the `desktop/gtk3` part from [the parts ecosystem](http://blog.sergiusens.org/posts/The-Snapcraft-Parts-Ecosystem/). Check out the output of `snapcraft define desktop/gtk3` to get an idea what it does.
  * `keepassx` ([tree](https://github.com/ubuntu/snappy-playpen/tree/master/keepassx)) uses the `copy` plugin to generate files read by the GTK desktop environment (`gschemas.compiled` and `giomodule.cache`):
 
   ```yaml
