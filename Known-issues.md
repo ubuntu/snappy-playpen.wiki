@@ -47,3 +47,7 @@ Links to the upstream bug lists:
  - .service files (like thumbler in ristretto):
    1. aren't accessible `** (ristretto:11165): WARNING **: DBUS-call failed:The name org.freedesktop.thumbnails.Thumbnailer1 was not provided by any .service files`
    2. can't be shared between snaps
+
+## Usability:
+
+ - Sideloading a project having confinment: devmode in snap.yaml without --devmode should [raise a warning](https://bugs.launchpad.net/ubuntu/+source/snappy/+bug/1599050)
