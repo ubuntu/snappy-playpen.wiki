@@ -17,6 +17,7 @@ Links to the upstream bug lists:
 - go: cannot find package ([error](http://paste.ubuntu.com/18025899/), [example code](https://github.com/elopio/snappy-playpen/tree/cloudfoundry-cli/cloudfoundry-cli))
 - symlinks broken from stage-packages (https://github.com/ubuntu/snappy-playpen/pull/61)
 - Permissions not retained on unpacked zip files with copy plugin. ([bug 1597008](https://bugs.launchpad.net/ubuntu/+source/snapcraft/+bug/1597008), [example](http://paste.ubuntu.com/18036392/))
+- make plugin poorly handles make-parameters, ([bug 1599521])(https://bugs.launchpad.net/ubuntu/+source/snapcraft/+bug/1599521)
 
 ## Wrappers
 - python shebang broken: 
