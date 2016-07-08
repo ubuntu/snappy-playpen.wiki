@@ -13,6 +13,7 @@ Links to the upstream bug lists:
 
 
 ## Building
+- gcalculator and many other (desktop) apps: has to hardcode (when possible) /snap/<appname>/current for datadir and other asset paths. Multiple discussions on the mailing list but no clear solution. No workaround when the build system doesn't allow this.
 - `pkg-config` does not find libraries from other parts ([bug 1595243](https://bugs.launchpad.net/snapcraft/+bug/1595243), [example 1](https://raw.githubusercontent.com/wandrewkeech/snappy-playpen/gimp-git/gimp-git/snapcraft.yaml), [example 2](http://bazaar.launchpad.net/~popey/+junk/kodibroken/view/head:/snapcraft.yaml), [example 3](https://github.com/ubuntu/snappy-playpen/blob/f58d396bff2503cf942d2afad65adbc4b6575192/pantheon-mail/snapcraft.yaml)) 
 - go: cannot find package ([error](http://paste.ubuntu.com/18025899/), [example code](https://github.com/elopio/snappy-playpen/tree/cloudfoundry-cli/cloudfoundry-cli))
 - symlinks broken from stage-packages (https://github.com/ubuntu/snappy-playpen/pull/61)
