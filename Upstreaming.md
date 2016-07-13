@@ -6,7 +6,7 @@ The Snappy Playpen is a fun and research project, but we want the world to benef
 
 | Status              | App              | Who        | Requirements | Link                   | Notes |
 | ------------------- | ---------------- | ---------- | ------------ | ---------------------- | ----- |
-| :grey_question:     | 2048             |            |              |                        |       |
+| :rotating_light:    | 2048             | dholbach   |              |                        | Needs to be slimmed down |
 | :grey_question:     | atom             |            |              |                        |       |
 | :grey_question:     | click-parser     |            |              |                        |       |
 | :grey_question:     | cloudfoundry-cli |            |              |                        |       |
