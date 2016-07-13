@@ -6,9 +6,58 @@ The Snappy Playpen is a fun and research project, but we want the world to benef
 
 | Status              | App              | Who        | Requirements | Link                   | Notes |
 | ------------------- | ---------------- | ---------- | ------------ | ---------------------- | ----- |
+| NEEDSWORK           | 2048             |            |              |                        |       |
+| NEEDSWORK           | atom             |            |              |                        |       |
+| NEEDSWORK           | click-parser     |            |              |                        |       |
+| NEEDSWORK           | cloudfoundry-cli |            |              |                        |       |
+| NEEDSWORK           | consul           |            |              |                        |       |
+| NEEDSWORK           | dcos-cli         |            |              |                        |       |
+| NEEDSWORK           | deis-workflow-cli|            |              |                        |       |
+| NEEDSWORK           | docker-compose   |            |              |                        |       |
+| NEEDSWORK           | dosbox           |            |              |                        |       |
+| NEEDSWORK           | ffmpeg           |            |              |                        |       |
+| NEEDSWORK           | galculator       |            |              |                        |       |
+| NEEDSWORK           | gazebo           |            |              |                        |       |
+| NEEDSWORK           | gitter-im        |            |              |                        |       |
+| NEEDSWORK           | heroku           |            |              |                        |       |
+| NEEDSWORK           | idea             |            |              |                        |       |
+| NEEDSWORK           | imagemagick-edge |            |              |                        |       |
+| NEEDSWORK           | imagemagick-stable|           |              |                        |       |
+| NEEDSWORK           | keepassx         |            |              |                        |       |
+| NEEDSWORK           | kpcli            |            |              |                        |       |
+| NEEDSWORK           | leafpad          |            |              |                        |       |
+| NEEDSWORK           | minetest         |            |              |                        |       |
+| NEEDSWORK           | mirageos         |            |              |                        |       |
 | PROPOSED            | moon-buggy       | sergiusens |              | [moon-buggy PR][mb-pr] |       |
+| NEEDSWORK           | mpv              |            |              |                        |       |
+| NEEDSWORK           | octoprint        |            |              |                        |       |
+| NEEDSWORK           | openjdk-demo     |            |              |                        |       |
+| NEEDSWORK           | openttd          |            |              |                        |       |
+| NEEDSWORK           | plank            |            |              |                        |       |
+| NEEDSWORK           | pluma            |            |              |                        |       |
+| NEEDSWORK           | podpublish       |            |              |                        |       |
+| NEEDSWORK           | qcomicbook       |            |              |                        |       |
+| NEEDSWORK           | qdriverstation   |            |              |                        |       |
+| DONE                | qownnotes        | pbek       |              | [qownnotes tree][qot]  |       |
+| NEEDSWORK           | ristretto        |            |              |                        |       |
+| NEEDSWORK           | scummvm          |            |              |                        |       |
+| NEEDSWORK           | shotwell         |            |              |                        |       |
+| NEEDSWORK           | smplayer         |            |              |                        |       |
+| NEEDSWORK           | snap-template    |            |              |                        |       |
+| NEEDSWORK           | subsurface       |            |              |                        |       |
+| NEEDSWORK           | sylpheed         |            |              |                        |       |
+| NEEDSWORK           | tinyproxy        |            |              |                        |       |
+| NEEDSWORK           | tyrant-unleashed-optimizer|   |              |                        |       |
+| PROPOSED            | ubuntu-clock-app | dholbach   |              | [Clock MP][clock-mp]   |       |
+| NEEDSWORK           | ubuntukylin-icon-theme |      |              |                        |       |
+| NEEDSWORK           | vault            |            |              |                        |       |
+| NEEDSWORK           | vlc              |            |              |                        |       |
+| NEEDSWORK           | wallpaperdownloader |         |              |                        |       |
+| NEEDSWORK           | youtube-dl       |            |              |                        |       |
 
 [mb-pr]: https://github.com/seehuhn/moon-buggy/pull/2
+[qot]: https://github.com/pbek/QOwnNotes/tree/develop/build-systems/snap/snapcraft
+[clock-mp]: https://code.launchpad.net/~dholbach/ubuntu-clock-app/snap-the-clock/
 
 For status use one of the following: ACCEPTED (`snapcraft.yaml` accepted in upstream tree), PROPOSED (`snapcraft.yaml` proposed in the upstream tree), NEEDSWORK (if a new interface is needed, or anything is broken along the way).
 
