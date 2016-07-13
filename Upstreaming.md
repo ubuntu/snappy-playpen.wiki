@@ -6,49 +6,49 @@ The Snappy Playpen is a fun and research project, but we want the world to benef
 
 | Status              | App              | Who        | Requirements | Link                   | Notes |
 | ------------------- | ---------------- | ---------- | ------------ | ---------------------- | ----- |
-| :rotating_light:    | 2048             |            |              |                        |       |
-| :rotating_light:    | atom             |            |              |                        |       |
-| :rotating_light:    | click-parser     |            |              |                        |       |
-| :rotating_light:    | cloudfoundry-cli |            |              |                        |       |
-| :rotating_light:    | consul           |            |              |                        |       |
-| :rotating_light:    | dcos-cli         |            |              |                        |       |
-| :rotating_light:    | deis-workflow-cli|            |              |                        |       |
-| :rotating_light:    | docker-compose   |            |              |                        |       |
-| :rotating_light:    | dosbox           |            |              |                        |       |
-| :rotating_light:    | ffmpeg           |            |              |                        |       |
-| :rotating_light:    | galculator       |            |              |                        |       |
-| :rotating_light:    | gazebo           |            |              |                        |       |
-| :rotating_light:    | gitter-im        |            |              |                        |       |
-| :rotating_light:    | heroku           |            |              |                        |       |
-| :rotating_light:    | idea             |            |              |                        |       |
-| :rotating_light:    | imagemagick-edge |            |              |                        |       |
-| :rotating_light:    | imagemagick-stable|           |              |                        |       |
-| :rotating_light:    | keepassx         |            |              |                        |       |
-| :rotating_light:    | kpcli            |            |              |                        |       |
-| :rotating_light:    | leafpad          |            |              |                        |       |
-| :rotating_light:    | minetest         |            |              |                        |       |
-| :rotating_light:    | mirageos         |            |              |                        |       |
+| :grey_question:     | 2048             |            |              |                        |       |
+| :grey_question:     | atom             |            |              |                        |       |
+| :grey_question:     | click-parser     |            |              |                        |       |
+| :grey_question:     | cloudfoundry-cli |            |              |                        |       |
+| :grey_question:     | consul           |            |              |                        |       |
+| :grey_question:     | dcos-cli         |            |              |                        |       |
+| :grey_question:     | deis-workflow-cli|            |              |                        |       |
+| :grey_question:     | docker-compose   |            |              |                        |       |
+| :grey_question:     | dosbox           |            |              |                        |       |
+| :grey_question:     | ffmpeg           |            |              |                        |       |
+| :grey_question:     | galculator       |            |              |                        |       |
+| :grey_question:     | gazebo           |            |              |                        |       |
+| :grey_question:     | gitter-im        |            |              |                        |       |
+| :grey_question:     | heroku           |            |              |                        |       |
+| :grey_question:     | idea             |            |              |                        |       |
+| :grey_question:     | imagemagick-edge |            |              |                        |       |
+| :grey_question:     | imagemagick-stable|           |              |                        |       |
+| :grey_question:     | keepassx         |            |              |                        |       |
+| :grey_question:     | kpcli            |            |              |                        |       |
+| :grey_question:     | leafpad          |            |              |                        |       |
+| :grey_question:     | minetest         |            |              |                        |       |
+| :grey_question:     | mirageos         |            |              |                        |       |
 | :email:             | moon-buggy       | sergiusens |              | [moon-buggy PR][mb-pr] |       |
-| :rotating_light:    | mpv              |            |              |                        |       |
-| :rotating_light:    | octoprint        |            |              |                        |       |
-| :rotating_light:    | openjdk-demo     |            |              |                        |       |
-| :rotating_light:    | openttd          |            |              |                        |       |
-| :rotating_light:    | plank            |            |              |                        |       |
-| :rotating_light:    | qcomicbook       |            |              |                        |       |
-| :rotating_light:    | qdriverstation   |            |              |                        |       |
+| :grey_question:     | mpv              |            |              |                        |       |
+| :grey_question:     | octoprint        |            |              |                        |       |
+| :grey_question:     | openjdk-demo     |            |              |                        |       |
+| :grey_question:     | openttd          |            |              |                        |       |
+| :grey_question:     | plank            |            |              |                        |       |
+| :grey_question:     | qcomicbook       |            |              |                        |       |
+| :grey_question:     | qdriverstation   |            |              |                        |       |
 | :rainbow:           | qownnotes        | pbek       |              | [qownnotes tree][qot]  |       |
-| :rotating_light:    | ristretto        |            |              |                        |       |
-| :rotating_light:    | scummvm          |            |              |                        |       |
-| :rotating_light:    | shotwell         |            |              |                        |       |
-| :rotating_light:    | smplayer         |            |              |                        |       |
-| :rotating_light:    | tinyproxy        |            |              |                        |       |
-| :rotating_light:    | tyrant-unleashed-optimizer|   |              |                        |       |
+| :grey_question:     | ristretto        |            |              |                        |       |
+| :grey_question:     | scummvm          |            |              |                        |       |
+| :grey_question:     | shotwell         |            |              |                        |       |
+| :grey_question:     | smplayer         |            |              |                        |       |
+| :grey_question:     | tinyproxy        |            |              |                        |       |
+| :grey_question:     | tyrant-unleashed-optimizer|   |              |                        |       |
 | :email:             | ubuntu-clock-app | dholbach   | can't use new launcher yet, blocked because of [bug 1600238](https://bugs.launchpad.net/snapcraft/+bug/1600238)  | [Clock MP][clock-mp]   |       |
-| :rotating_light:    | ubuntukylin-icon-theme |      |              |                        |       |
-| :rotating_light:    | vault            |            |              |                        |       |
-| :rotating_light:    | vlc              |            |              |                        |       |
-| :rotating_light:    | wallpaperdownloader |         |              |                        |       |
-| :rotating_light:    | youtube-dl       |            |              |                        |       |
+| :grey_question:     | ubuntukylin-icon-theme |      |              |                        |       |
+| :grey_question:     | vault            |            |              |                        |       |
+| :grey_question:     | vlc              |            |              |                        |       |
+| :grey_question:     | wallpaperdownloader |         |              |                        |       |
+| :grey_question:     | youtube-dl       |            |              |                        |       |
 
 [mb-pr]: https://github.com/seehuhn/moon-buggy/pull/2
 [qot]: https://github.com/pbek/QOwnNotes/tree/develop/build-systems/snap/snapcraft
