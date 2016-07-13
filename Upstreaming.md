@@ -34,8 +34,6 @@ The Snappy Playpen is a fun and research project, but we want the world to benef
 | :rotating_light:    | openjdk-demo     |            |              |                        |       |
 | :rotating_light:    | openttd          |            |              |                        |       |
 | :rotating_light:    | plank            |            |              |                        |       |
-| :rotating_light:    | pluma            |            |              |                        |       |
-| :rotating_light:    | podpublish       |            |              |                        |       |
 | :rotating_light:    | qcomicbook       |            |              |                        |       |
 | :rotating_light:    | qdriverstation   |            |              |                        |       |
 | :rainbow:           | qownnotes        | pbek       |              | [qownnotes tree][qot]  |       |
