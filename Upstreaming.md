@@ -61,8 +61,9 @@ The Snappy Playpen is a fun and research project, but we want the world to benef
 Use these statuses in the table:
 
 | Code               | Emoji            | Explanation                                                   |
+| ------------------ | ---------------- | ------------------------------------------------------------- |
 | `:rotating_light:` | :rotating_light: | needs work (new interface needed, or anything else is broken) |
-| `:email:`          | :email:          | :email: (`snapcraft.yaml` :email: in the upstream tree)     |
+| `:email:`          | :email:          | accepted (`snapcraft.yaml` accepted in the upstream tree)     |
 | `:rainbow:`        | :rainbow:        | accepted (`snapcraft.yaml` accepted in upstream tree)         |
 
 Whichever status you pick, make sure you add a link to document what's required. If there's multiple bugs in question, make sure you list all of them. We want to use this list to make sure we get common issues fixed together with the `snapcraft`, `snapd` and `snap-confine` developers. Have a look at our list of [known issues](https://github.com/ubuntu/snappy-playpen/wiki/Known-issues) to see if your issue has maybe been filed already.
