@@ -6,57 +6,64 @@ The Snappy Playpen is a fun and research project, but we want the world to benef
 
 | Status              | App              | Who        | Requirements | Link                   | Notes |
 | ------------------- | ---------------- | ---------- | ------------ | ---------------------- | ----- |
-| NEEDSWORK           | 2048             |            |              |                        |       |
-| NEEDSWORK           | atom             |            |              |                        |       |
-| NEEDSWORK           | click-parser     |            |              |                        |       |
-| NEEDSWORK           | cloudfoundry-cli |            |              |                        |       |
-| NEEDSWORK           | consul           |            |              |                        |       |
-| NEEDSWORK           | dcos-cli         |            |              |                        |       |
-| NEEDSWORK           | deis-workflow-cli|            |              |                        |       |
-| NEEDSWORK           | docker-compose   |            |              |                        |       |
-| NEEDSWORK           | dosbox           |            |              |                        |       |
-| NEEDSWORK           | ffmpeg           |            |              |                        |       |
-| NEEDSWORK           | galculator       |            |              |                        |       |
-| NEEDSWORK           | gazebo           |            |              |                        |       |
-| NEEDSWORK           | gitter-im        |            |              |                        |       |
-| NEEDSWORK           | heroku           |            |              |                        |       |
-| NEEDSWORK           | idea             |            |              |                        |       |
-| NEEDSWORK           | imagemagick-edge |            |              |                        |       |
-| NEEDSWORK           | imagemagick-stable|           |              |                        |       |
-| NEEDSWORK           | keepassx         |            |              |                        |       |
-| NEEDSWORK           | kpcli            |            |              |                        |       |
-| NEEDSWORK           | leafpad          |            |              |                        |       |
-| NEEDSWORK           | minetest         |            |              |                        |       |
-| NEEDSWORK           | mirageos         |            |              |                        |       |
-| PROPOSED            | moon-buggy       | sergiusens |              | [moon-buggy PR][mb-pr] |       |
-| NEEDSWORK           | mpv              |            |              |                        |       |
-| NEEDSWORK           | octoprint        |            |              |                        |       |
-| NEEDSWORK           | openjdk-demo     |            |              |                        |       |
-| NEEDSWORK           | openttd          |            |              |                        |       |
-| NEEDSWORK           | plank            |            |              |                        |       |
-| NEEDSWORK           | pluma            |            |              |                        |       |
-| NEEDSWORK           | podpublish       |            |              |                        |       |
-| NEEDSWORK           | qcomicbook       |            |              |                        |       |
-| NEEDSWORK           | qdriverstation   |            |              |                        |       |
-| DONE                | qownnotes        | pbek       |              | [qownnotes tree][qot]  |       |
-| NEEDSWORK           | ristretto        |            |              |                        |       |
-| NEEDSWORK           | scummvm          |            |              |                        |       |
-| NEEDSWORK           | shotwell         |            |              |                        |       |
-| NEEDSWORK           | smplayer         |            |              |                        |       |
-| NEEDSWORK           | tinyproxy        |            |              |                        |       |
-| NEEDSWORK           | tyrant-unleashed-optimizer|   |              |                        |       |
-| PROPOSED            | ubuntu-clock-app | dholbach   | can't use new launcher yet, blocked because of [bug 1600238](https://bugs.launchpad.net/snapcraft/+bug/1600238)  | [Clock MP][clock-mp]   |       |
-| NEEDSWORK           | ubuntukylin-icon-theme |      |              |                        |       |
-| NEEDSWORK           | vault            |            |              |                        |       |
-| NEEDSWORK           | vlc              |            |              |                        |       |
-| NEEDSWORK           | wallpaperdownloader |         |              |                        |       |
-| NEEDSWORK           | youtube-dl       |            |              |                        |       |
+| :rotating_light:    | 2048             |            |              |                        |       |
+| :rotating_light:    | atom             |            |              |                        |       |
+| :rotating_light:    | click-parser     |            |              |                        |       |
+| :rotating_light:    | cloudfoundry-cli |            |              |                        |       |
+| :rotating_light:    | consul           |            |              |                        |       |
+| :rotating_light:    | dcos-cli         |            |              |                        |       |
+| :rotating_light:    | deis-workflow-cli|            |              |                        |       |
+| :rotating_light:    | docker-compose   |            |              |                        |       |
+| :rotating_light:    | dosbox           |            |              |                        |       |
+| :rotating_light:    | ffmpeg           |            |              |                        |       |
+| :rotating_light:    | galculator       |            |              |                        |       |
+| :rotating_light:    | gazebo           |            |              |                        |       |
+| :rotating_light:    | gitter-im        |            |              |                        |       |
+| :rotating_light:    | heroku           |            |              |                        |       |
+| :rotating_light:    | idea             |            |              |                        |       |
+| :rotating_light:    | imagemagick-edge |            |              |                        |       |
+| :rotating_light:    | imagemagick-stable|           |              |                        |       |
+| :rotating_light:    | keepassx         |            |              |                        |       |
+| :rotating_light:    | kpcli            |            |              |                        |       |
+| :rotating_light:    | leafpad          |            |              |                        |       |
+| :rotating_light:    | minetest         |            |              |                        |       |
+| :rotating_light:    | mirageos         |            |              |                        |       |
+| :email:             | moon-buggy       | sergiusens |              | [moon-buggy PR][mb-pr] |       |
+| :rotating_light:    | mpv              |            |              |                        |       |
+| :rotating_light:    | octoprint        |            |              |                        |       |
+| :rotating_light:    | openjdk-demo     |            |              |                        |       |
+| :rotating_light:    | openttd          |            |              |                        |       |
+| :rotating_light:    | plank            |            |              |                        |       |
+| :rotating_light:    | pluma            |            |              |                        |       |
+| :rotating_light:    | podpublish       |            |              |                        |       |
+| :rotating_light:    | qcomicbook       |            |              |                        |       |
+| :rotating_light:    | qdriverstation   |            |              |                        |       |
+| :rainbow:           | qownnotes        | pbek       |              | [qownnotes tree][qot]  |       |
+| :rotating_light:    | ristretto        |            |              |                        |       |
+| :rotating_light:    | scummvm          |            |              |                        |       |
+| :rotating_light:    | shotwell         |            |              |                        |       |
+| :rotating_light:    | smplayer         |            |              |                        |       |
+| :rotating_light:    | tinyproxy        |            |              |                        |       |
+| :rotating_light:    | tyrant-unleashed-optimizer|   |              |                        |       |
+| :email:             | ubuntu-clock-app | dholbach   | can't use new launcher yet, blocked because of [bug 1600238](https://bugs.launchpad.net/snapcraft/+bug/1600238)  | [Clock MP][clock-mp]   |       |
+| :rotating_light:    | ubuntukylin-icon-theme |      |              |                        |       |
+| :rotating_light:    | vault            |            |              |                        |       |
+| :rotating_light:    | vlc              |            |              |                        |       |
+| :rotating_light:    | wallpaperdownloader |         |              |                        |       |
+| :rotating_light:    | youtube-dl       |            |              |                        |       |
 
 [mb-pr]: https://github.com/seehuhn/moon-buggy/pull/2
 [qot]: https://github.com/pbek/QOwnNotes/tree/develop/build-systems/snap/snapcraft
 [clock-mp]: https://code.launchpad.net/~dholbach/ubuntu-clock-app/snap-the-clock/
 
-For status use one of the following: ACCEPTED (`snapcraft.yaml` accepted in upstream tree), PROPOSED (`snapcraft.yaml` proposed in the upstream tree), NEEDSWORK (if a new interface is needed, or anything is broken along the way).
+### Status
+
+Use these statuses in the table:
+
+| Code               | Emoji            | Explanation                                                   |
+| `:rotating_light:` | :rotating_light: | needs work (new interface needed, or anything else is broken) |
+| `:email:`          | :email:          | :email: (`snapcraft.yaml` :email: in the upstream tree)     |
+| `:rainbow:`        | :rainbow:        | accepted (`snapcraft.yaml` accepted in upstream tree)         |
 
 Whichever status you pick, make sure you add a link to document what's required. If there's multiple bugs in question, make sure you list all of them. We want to use this list to make sure we get common issues fixed together with the `snapcraft`, `snapd` and `snap-confine` developers. Have a look at our list of [known issues](https://github.com/ubuntu/snappy-playpen/wiki/Known-issues) to see if your issue has maybe been filed already.
 
