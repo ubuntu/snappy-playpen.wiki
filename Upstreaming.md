@@ -48,7 +48,7 @@ The Snappy Playpen is a fun and research project, but we want the world to benef
 | NEEDSWORK           | sylpheed         |            |              |                        |       |
 | NEEDSWORK           | tinyproxy        |            |              |                        |       |
 | NEEDSWORK           | tyrant-unleashed-optimizer|   |              |                        |       |
-| PROPOSED            | ubuntu-clock-app | dholbach   |              | [Clock MP][clock-mp]   |       |
+| PROPOSED            | ubuntu-clock-app | dholbach   | can't use new launcher yet, blocked because of [bug 1600238](https://bugs.launchpad.net/snapcraft/+bug/1600238)  | [Clock MP][clock-mp]   |       |
 | NEEDSWORK           | ubuntukylin-icon-theme |      |              |                        |       |
 | NEEDSWORK           | vault            |            |              |                        |       |
 | NEEDSWORK           | vlc              |            |              |                        |       |
