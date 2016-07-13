@@ -17,7 +17,6 @@ The Snappy Playpen is a fun and research project, but we want the world to benef
 | :grey_question:     | dosbox           |            |              |                        |       |
 | :grey_question:     | ffmpeg           |            |              |                        |       |
 | :grey_question:     | galculator       |            |              |                        |       |
-| :grey_question:     | gazebo           |            |              |                        |       |
 | :grey_question:     | gitter-im        |            |              |                        |       |
 | :grey_question:     | heroku           |            |              |                        |       |
 | :grey_question:     | idea             |            |              |                        |       |
