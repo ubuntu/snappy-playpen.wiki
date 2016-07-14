@@ -29,7 +29,6 @@ The Snappy Playpen is a fun and research project, but we want the world to benef
 | :grey_question:     | mirageos         |            |              |                        |       |
 | :email:             | moon-buggy       | sergiusens |              | [moon-buggy PR][mb-pr] |       |
 | :grey_question:     | mpv              |            |              |                        |       |
-| :grey_question:     | octoprint        |            |              |                        |       |
 | :grey_question:     | openjdk-demo     |            |              |                        |       |
 | :grey_question:     | openttd          |            |              |                        |       |
 | :grey_question:     | plank            |            |              |                        |       |
