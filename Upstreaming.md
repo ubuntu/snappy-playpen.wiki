@@ -32,7 +32,7 @@ The Snappy Playpen is a fun and research project, but we want the world to benef
 | :grey_question:     | openjdk-demo     |            |              |                        |       |
 | :grey_question:     | openttd          |            |              |                        |       |
 | :grey_question:     | plank            |            |              |                        |       |
-| :grey_question:     | qcomicbook       |            |              |                        |       |
+| :grey_question:     | qcomicbook       | pstolowski |              |                        |       |
 | :grey_question:     | qdriverstation   |            |              |                        |       |
 | :rainbow:           | qownnotes        | pbek       |              | [qownnotes tree][qot]  |       |
 | :rotating_light:    | ristretto        | dholbach   | `tumbler` service can't index photos easily yet (dbus service issue) |       |
@@ -45,7 +45,7 @@ The Snappy Playpen is a fun and research project, but we want the world to benef
 | :grey_question:     | ubuntukylin-icon-theme |      |              |                        |       |
 | :grey_question:     | vault            |            |              |                        |       |
 | :grey_question:     | vlc              |            |              |                        |       |
-| :grey_question:     | wallpaperdownloader |         |              |                        |       |
+| :grey_question:     | wallpaperdownloader | egara   |              |                        |       |
 | :grey_question:     | youtube-dl       |            |              |                        |       |
 
 [mb-pr]: https://github.com/seehuhn/moon-buggy/pull/2
