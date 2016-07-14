@@ -6,7 +6,7 @@ The Snappy Playpen is a fun and research project, but we want the world to benef
 
 | Status              | App              | Who        | Requirements | Link                   | Notes |
 | ------------------- | ---------------- | ---------- | ------------ | ---------------------- | ----- |
-| :rotating_light:    | 2048             | dholbach   |              |                        | Needs to be slimmed down |
+| :rotating_light:    | 2048             | dholbach   | Blocked on [1602728][1602728] and [1602728][1602728] |                        | Needs to be slimmed down |
 | :grey_question:     | atom             |            |              |                        |       |
 | :grey_question:     | click-parser     |            |              |                        |       |
 | :grey_question:     | cloudfoundry-cli |            |              |                        |       |
@@ -16,7 +16,7 @@ The Snappy Playpen is a fun and research project, but we want the world to benef
 | :grey_question:     | docker-compose   |            |              |                        |       |
 | :grey_question:     | dosbox           |            |              |                        |       |
 | :grey_question:     | ffmpeg           |            |              |                        |       |
-| :grey_question:     | galculator       |            |              |                        |       |
+| :rotating_light:    | galculator       |            | Blocked on [1602728][1602728] and [1602728][1602728] |                        | Needs to be slimmed down |
 | :grey_question:     | gitter-im        |            |              |                        |       |
 | :grey_question:     | heroku           |            |              |                        |       |
 | :grey_question:     | idea             |            |              |                        |       |
@@ -24,7 +24,7 @@ The Snappy Playpen is a fun and research project, but we want the world to benef
 | :grey_question:     | imagemagick-stable|           |              |                        |       |
 | :grey_question:     | keepassx         |            |              |                        |       |
 | :grey_question:     | kpcli            |            |              |                        |       |
-| :grey_question:     | leafpad          | dholbach   | Blocked on [1602728][1602728] and [1602728][1602728] |                    | Needs to be slimmed down |
+| :rotating_light:    | leafpad          | dholbach   | Blocked on [1602728][1602728] and [1602728][1602728] |                    | Needs to be slimmed down |
 | :grey_question:     | minetest         |            |              |                        |       |
 | :grey_question:     | mirageos         |            |              |                        |       |
 | :email:             | moon-buggy       | sergiusens |              | [moon-buggy PR][mb-pr] |       |
