@@ -61,6 +61,7 @@ Use these statuses in the table:
 
 | Code               | Emoji            | Explanation                                                   |
 | ------------------ | ---------------- | ------------------------------------------------------------- |
+| `:grey_question:`  | :grey_question:  | unknown                                                       |
 | `:rotating_light:` | :rotating_light: | needs work (new interface needed, or anything else is broken) |
 | `:email:`          | :email:          | proposed (`snapcraft.yaml` proposed for the upstream tree)    |
 | `:rainbow:`        | :rainbow:        | accepted (`snapcraft.yaml` accepted in upstream tree)         |
