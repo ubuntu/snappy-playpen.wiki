@@ -99,5 +99,6 @@ When you write the inclusion request, you should make sure to refer to http://sn
  - Necessary libraries and dependencies can be bundled to give maximum amount of control over the stack.
  - The `.snap` can be built by just running `snapcraft`, publishing it to the store is just a matter of `snapcraft upload <.snap file>`.
  - The store offers multiple release channels (`stable`, which is the default and `beta` and `edge` too).
+ - Services like Launchpad offer building of snaps from your git tree ([current state of Launchpad in this regard](https://lists.snapcraft.io/archives/snapcraft/2016-July/000360.html))
 
 One thing you might also want to mention is [the publishing procedure](https://developer.ubuntu.com/en/snappy/build-apps/) and [app name registration procedure](https://developer.ubuntu.com/en/blog/2016/06/29/snapcraft-212/). Particularly the latter is important for upstreams to have control over publishing their app.
