@@ -16,7 +16,7 @@ The Snappy Playpen is a fun and research project, but we want the world to benef
 | :grey_question:     | docker-compose   |            |              |                        |       |
 | :grey_question:     | dosbox           |            |              |                        |       |
 | :grey_question:     | ffmpeg           |            |              |                        |       |
-| :rotating_light:    | galculator       |            | Blocked on [1602728][1602728] and [1602728][1602728] |                        | Needs to be slimmed down |
+| :rotating_light:    | galculator       |            | Blocked on [1600238][1600238] and [1602728][1602728] |                        | Needs to be slimmed down |
 | :grey_question:     | gitter-im        |            |              |                        |       |
 | :grey_question:     | heroku           |            |              |                        |       |
 | :grey_question:     | idea             |            |              |                        |       |
@@ -25,7 +25,7 @@ The Snappy Playpen is a fun and research project, but we want the world to benef
 | :grey_question:     | jtiledownloader  | dplanella  |              |                        |       |
 | :grey_question:     | keepassx         |            |              |                        |       |
 | :grey_question:     | kpcli            |            |              |                        |       |
-| :rotating_light:    | leafpad          | dholbach   | Blocked on [1602728][1602728] and [1602728][1602728] |                    | Needs to be slimmed down |
+| :rotating_light:    | leafpad          | dholbach   | Blocked on [1600238][1600238] and [1602728][1602728] |                    | Needs to be slimmed down |
 | :grey_question:     | minetest         |            |              |                        |       |
 | :grey_question:     | mirageos         |            |              |                        |       |
 | :email:             | moon-buggy       | sergiusens |              | [moon-buggy PR][mb-pr] |       |
