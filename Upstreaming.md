@@ -6,7 +6,7 @@ The Snappy Playpen is a fun and research project, but we want the world to benef
 
 | Status              | App              | Who        | Requirements | Link                   | Notes |
 | ------------------- | ---------------- | ---------- | ------------ | ---------------------- | ----- |
-| :rotating_light:    | 2048             | dholbach   | Blocked on [1602728][1602728] and [1602728][1602728] |                        | Needs to be slimmed down |
+| :rotating_light:    | 2048             | dholbach   | Blocked on [1600238][1600238] and [1602728][1602728] |                        | Needs to be slimmed down |
 | :grey_question:     | atom             |            |              |                        |       |
 | :grey_question:     | click-parser     |            |              |                        |       |
 | :grey_question:     | cloudfoundry-cli |            |              |                        |       |
