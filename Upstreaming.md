@@ -22,6 +22,7 @@ The Snappy Playpen is a fun and research project, but we want the world to benef
 | :grey_question:     | idea             |            |              |                        |       |
 | :grey_question:     | imagemagick-edge |            |              |                        |       |
 | :grey_question:     | imagemagick-stable|           |              |                        |       |
+| :grey_question:     | jtiledownloader  | dplanella  |              |                        |       |
 | :grey_question:     | keepassx         |            |              |                        |       |
 | :grey_question:     | kpcli            |            |              |                        |       |
 | :rotating_light:    | leafpad          | dholbach   | Blocked on [1602728][1602728] and [1602728][1602728] |                    | Needs to be slimmed down |
