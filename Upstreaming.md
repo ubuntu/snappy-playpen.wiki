@@ -24,7 +24,7 @@ The Snappy Playpen is a fun and research project, but we want the world to benef
 | :grey_question:     | imagemagick-stable|           |              |                        |       |
 | :grey_question:     | keepassx         |            |              |                        |       |
 | :grey_question:     | kpcli            |            |              |                        |       |
-| :grey_question:     | leafpad          |            |              |                        |       |
+| :grey_question:     | leafpad          | dholbach   | Blocked on [1602728][1602728] and [1602728][1602728] |                    | Needs to be slimmed down |
 | :grey_question:     | minetest         |            |              |                        |       |
 | :grey_question:     | mirageos         |            |              |                        |       |
 | :email:             | moon-buggy       | sergiusens |              | [moon-buggy PR][mb-pr] |       |
@@ -51,6 +51,9 @@ The Snappy Playpen is a fun and research project, but we want the world to benef
 [mb-pr]: https://github.com/seehuhn/moon-buggy/pull/2
 [qot]: https://github.com/pbek/QOwnNotes/tree/develop/build-systems/snap/snapcraft
 [clock-mp]: https://code.launchpad.net/~dholbach/ubuntu-clock-app/snap-the-clock/+merge/299947
+[1602728]: https://bugs.launchpad.net/snapcraft/+bug/1602728
+[1600238]: https://bugs.launchpad.net/snapcraft/+bug/1600238
+
 
 ### Status
 
