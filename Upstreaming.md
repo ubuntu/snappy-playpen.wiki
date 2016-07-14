@@ -51,7 +51,7 @@ The Snappy Playpen is a fun and research project, but we want the world to benef
 
 [mb-pr]: https://github.com/seehuhn/moon-buggy/pull/2
 [qot]: https://github.com/pbek/QOwnNotes/tree/develop/build-systems/snap/snapcraft
-[clock-mp]: https://code.launchpad.net/~dholbach/ubuntu-clock-app/snap-the-clock/
+[clock-mp]: https://code.launchpad.net/~dholbach/ubuntu-clock-app/snap-the-clock/+merge/299947
 
 ### Status
 
