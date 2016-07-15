@@ -19,6 +19,7 @@ The Snappy Playpen is a fun and research project, but we want the world to benef
 | :rotating_light:    | galculator       |            | Blocked on [1600238][1600238] and [1602728][1602728] |                        | Needs to be slimmed down |
 | :grey_question:     | gitter-im        |            |              |                        |       |
 | :grey_question:     | heroku           |            |              |                        |       |
+| :grey_question:     | hexchat          |            |              |                        |       |
 | :grey_question:     | idea             |            |              |                        |       |
 | :grey_question:     | imagemagick-edge |            |              |                        |       |
 | :grey_question:     | imagemagick-stable|           |              |                        |       |
