@@ -37,6 +37,7 @@ The Snappy Playpen is a fun and research project, but we want the world to benef
 | :grey_question:     | qcomicbook       | pstolowski |              |                        |       |
 | :grey_question:     | qdriverstation   |            |              |                        |       |
 | :rainbow:           | qownnotes        | pbek       |              | [qownnotes tree][qot]  |       |
+| :grey_question:     | residualvm       |            |              |                        |       |
 | :rotating_light:    | ristretto        | dholbach   | `tumbler` service can't index photos easily yet (dbus service issue) |       |
 | :grey_question:     | scummvm          |            |              |                        |       |
 | :grey_question:     | shotwell         |            |              |                        |       |
