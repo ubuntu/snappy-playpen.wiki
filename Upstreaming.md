@@ -44,7 +44,7 @@ The Snappy Playpen is a fun and research project, but we want the world to benef
 | :grey_question:     | smplayer         |            |              |                        |       |
 | :grey_question:     | tinyproxy        |            |              |                        |       |
 | :grey_question:     | tyrant-unleashed-optimizer|   |              |                        |       |
-| :email:             | ubuntu-clock-app | dholbach   | can't use new launcher yet, blocked because of [bug 1600238](https://bugs.launchpad.net/snapcraft/+bug/1600238)  | [Clock MP][clock-mp]   |       |
+| :rainbow:           | ubuntu-clock-app | dholbach   | can't use new launcher yet, blocked because of [bug 1600238](https://bugs.launchpad.net/snapcraft/+bug/1600238)  | [Clock tree][clock] |       |
 | :grey_question:     | ubuntukylin-icon-theme |      |              |                        |       |
 | :grey_question:     | vault            |            |              |                        |       |
 | :grey_question:     | vlc              |            |              |                        |       |
@@ -53,7 +53,7 @@ The Snappy Playpen is a fun and research project, but we want the world to benef
 
 [mb-pr]: https://github.com/seehuhn/moon-buggy/pull/2
 [qot]: https://github.com/pbek/QOwnNotes/tree/develop/build-systems/snap/snapcraft
-[clock-mp]: https://code.launchpad.net/~dholbach/ubuntu-clock-app/snap-the-clock/+merge/299947
+[clock]: http://bazaar.launchpad.net/~ubuntu-clock-dev/ubuntu-clock-app/trunk/view/head:/snapcraft.yaml
 [1602728]: https://bugs.launchpad.net/snapcraft/+bug/1602728
 [1600238]: https://bugs.launchpad.net/snapcraft/+bug/1600238
 
