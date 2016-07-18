@@ -35,7 +35,7 @@ The Snappy Playpen is a fun and research project, but we want the world to benef
 | :grey_question:     | openttd          |            |              |                        |       |
 | :grey_question:     | plank            |            |              |                        |       |
 | :grey_question:     | qcomicbook       | pstolowski |              |                        |       |
-| :grey_question:     | qdriverstation   |            |              |                        |       |
+| :rainbow:           | qdriverstation   | alex-spataru |            | [qdriverstation tree][qd] |    |
 | :rainbow:           | qownnotes        | pbek       |              | [qownnotes tree][qot]  |       |
 | :grey_question:     | residualvm       |            |              |                        |       |
 | :rotating_light:    | ristretto        | dholbach   | `tumbler` service can't index photos easily yet (dbus service issue) |       |
@@ -54,6 +54,7 @@ The Snappy Playpen is a fun and research project, but we want the world to benef
 [mb-pr]: https://github.com/seehuhn/moon-buggy/pull/2
 [qot]: https://github.com/pbek/QOwnNotes/tree/develop/build-systems/snap/snapcraft
 [clock]: http://bazaar.launchpad.net/~ubuntu-clock-dev/ubuntu-clock-app/trunk/view/head:/snapcraft.yaml
+[qd]: https://github.com/FRC-Utilities/QDriverStation/blob/master/etc/deploy/linux/snapcraft/snapcraft.yaml
 [1602728]: https://bugs.launchpad.net/snapcraft/+bug/1602728
 [1600238]: https://bugs.launchpad.net/snapcraft/+bug/1600238
 
