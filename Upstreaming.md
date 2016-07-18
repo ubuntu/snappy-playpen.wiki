@@ -33,14 +33,14 @@ The Snappy Playpen is a fun and research project, but we want the world to benef
 | :grey_question:     | mpv              |            |              |                        |       |
 | :grey_question:     | openjdk-demo     |            |              |                        |       |
 | :grey_question:     | openttd          |            |              |                        |       |
-| :grey_question:     | plank            |            |              |                        |       |
+| :grey_question:     | plank            | mhall119   |              |                        |       |
 | :email:             | qcomicbook       | pstolowski |              | [qcomicbook issue][qci]|       |
 | :rainbow:           | qdriverstation   | alex-spataru |            | [qdriverstation tree][qd] |    |
 | :rainbow:           | qownnotes        | pbek       |              | [qownnotes tree][qot]  |       |
 | :grey_question:     | residualvm       |            |              |                        |       |
 | :rotating_light:    | ristretto        | dholbach   | `tumbler` service can't index photos easily yet (dbus service issue) |       |
 | :grey_question:     | scummvm          |            |              |                        |       |
-| :grey_question:     | shotwell         |            |              |                        |       |
+| :grey_question:     | shotwell         | mhall119   |              |                        |       |
 | :grey_question:     | smplayer         |            |              |                        |       |
 | :grey_question:     | tinyproxy        |            |              |                        |       |
 | :grey_question:     | tyrant-unleashed-optimizer|   |              |                        |       |
