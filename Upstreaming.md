@@ -34,7 +34,7 @@ The Snappy Playpen is a fun and research project, but we want the world to benef
 | :grey_question:     | openjdk-demo     |            |              |                        |       |
 | :grey_question:     | openttd          |            |              |                        |       |
 | :grey_question:     | plank            |            |              |                        |       |
-| :grey_question:     | qcomicbook       | pstolowski |              |                        |       |
+| :email:             | qcomicbook       | pstolowski |              | [qcomicbook issue][qci]|       |
 | :rainbow:           | qdriverstation   | alex-spataru |            | [qdriverstation tree][qd] |    |
 | :rainbow:           | qownnotes        | pbek       |              | [qownnotes tree][qot]  |       |
 | :grey_question:     | residualvm       |            |              |                        |       |
@@ -55,6 +55,7 @@ The Snappy Playpen is a fun and research project, but we want the world to benef
 [qot]: https://github.com/pbek/QOwnNotes/tree/develop/build-systems/snap/snapcraft
 [clock]: http://bazaar.launchpad.net/~ubuntu-clock-dev/ubuntu-clock-app/trunk/view/head:/snapcraft.yaml
 [qd]: https://github.com/FRC-Utilities/QDriverStation/blob/master/etc/deploy/linux/snapcraft/snapcraft.yaml
+[qci]: https://github.com/stolowski/QComicBook/issues/20
 [1602728]: https://bugs.launchpad.net/snapcraft/+bug/1602728
 [1600238]: https://bugs.launchpad.net/snapcraft/+bug/1600238
 
