@@ -39,7 +39,7 @@ The Snappy Playpen is a fun and research project, but we want the world to benef
 | :rainbow:           | qownnotes        | pbek       |              | [qownnotes tree][qot]  |       |
 | :grey_question:     | residualvm       |            |              |                        |       |
 | :rotating_light:    | ristretto        | dholbach   | `tumbler` service can't index photos easily yet (dbus service issue) |       |
-| :grey_question:     | scummvm          |            |              |                        |       |
+| :grey_question:     | scummvm          | caldav     |              |                        |       |
 | :grey_question:     | shotwell         | mhall119   |              |                        |       |
 | :grey_question:     | smplayer         |            |              |                        |       |
 | :grey_question:     | tinyproxy        |            |              |                        |       |
@@ -47,9 +47,9 @@ The Snappy Playpen is a fun and research project, but we want the world to benef
 | :rainbow:           | ubuntu-clock-app | dholbach   | can't use new launcher yet, blocked because of [bug 1600238](https://bugs.launchpad.net/snapcraft/+bug/1600238)  | [Clock tree][clock] |       |
 | :grey_question:     | ubuntukylin-icon-theme |      |              |                        |       |
 | :grey_question:     | vault            |            |              |                        |       |
-| :grey_question:     | vlc              |            |              |                        |       |
+| :grey_question:     | vlc              | caldav     |              |                        |       |
 | :email:             | wallpaperdownloader | egara   |              | [wallpaperdownloader issue][wpi] |       |
-| :grey_question:     | youtube-dl       |            |              |                        |       |
+| :grey_question:     | youtube-dl       | caldav     |              |                        |       |
 
 [mb-pr]: https://github.com/seehuhn/moon-buggy/pull/2
 [qot]: https://github.com/pbek/QOwnNotes/tree/develop/build-systems/snap/snapcraft
