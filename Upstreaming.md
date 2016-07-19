@@ -48,14 +48,14 @@ The Snappy Playpen is a fun and research project, but we want the world to benef
 | :grey_question:     | ubuntukylin-icon-theme |      |              |                        |       |
 | :grey_question:     | vault            |            |              |                        |       |
 | :grey_question:     | vlc              | caldav     |              |                        |       |
-| :email:             | wallpaperdownloader | egara   |              | [wallpaperdownloader issue][wpi] |       |
+| :rainbow:             | wallpaperdownloader | egara   |              | [wallpaperdownloader issue][wp] |       |
 | :grey_question:     | youtube-dl       | caldav     |              |                        |       |
 
 [mb-pr]: https://github.com/seehuhn/moon-buggy/pull/2
 [qot]: https://github.com/pbek/QOwnNotes/tree/develop/build-systems/snap/snapcraft
 [clock]: http://bazaar.launchpad.net/~ubuntu-clock-dev/ubuntu-clock-app/trunk/view/head:/snapcraft.yaml
 [qd]: https://github.com/FRC-Utilities/QDriverStation/blob/master/etc/deploy/linux/snapcraft/snapcraft.yaml
-[wpi]: https://bitbucket.org/eloy_garcia_pca/wallpaperdownloader/issues/5/land-snapcraftyaml-from-snappy-playpen
+[wp]: https://bitbucket.org/eloy_garcia_pca/wallpaperdownloader/src
 [qci]: https://github.com/stolowski/QComicBook/issues/20
 [1602728]: https://bugs.launchpad.net/snapcraft/+bug/1602728
 [1600238]: https://bugs.launchpad.net/snapcraft/+bug/1600238
