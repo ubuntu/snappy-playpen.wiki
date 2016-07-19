@@ -48,7 +48,7 @@ The Snappy Playpen is a fun and research project, but we want the world to benef
 | :grey_question:     | ubuntukylin-icon-theme |      |              |                        |       |
 | :grey_question:     | vault            |            |              |                        |       |
 | :grey_question:     | vlc              | caldav     |              |                        |       |
-| :rainbow:             | wallpaperdownloader | egara   |              | [wallpaperdownloader issue][wp] |       |
+| :rainbow:             | wallpaperdownloader | egara   |              | [wallpaperdownloader][wp] |       |
 | :grey_question:     | youtube-dl       | caldav     |              |                        |       |
 
 [mb-pr]: https://github.com/seehuhn/moon-buggy/pull/2
