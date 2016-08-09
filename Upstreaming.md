@@ -6,7 +6,7 @@ The Snappy Playpen is a fun and research project, but we want the world to benef
 
 | Status              | App              | Who        | Requirements | Link                   | Notes |
 | ------------------- | ---------------- | ---------- | ------------ | ---------------------- | ----- |
-| :rotating_light:    | 2048             | dholbach   | Blocked on [1600238][1600238] and [1602728][1602728] |                        | Needs to be slimmed down |
+| :rotating_light:    | 2048             | dholbach   | blocked on desktop content snap |  | Needs to be slimmed down |
 | :grey_question:     | atom             |            |              |                        |       |
 | :grey_question:     | click-parser     |            |              |                        |       |
 | :grey_question:     | cloudfoundry-cli |            |              |                        |       |
@@ -16,7 +16,7 @@ The Snappy Playpen is a fun and research project, but we want the world to benef
 | :grey_question:     | docker-compose   |            |              |                        |       |
 | :grey_question:     | dosbox           |            |              |                        |       |
 | :grey_question:     | ffmpeg           |            |              |                        |       |
-| :rotating_light:    | galculator       |            | Blocked on [1600238][1600238] and [1602728][1602728] |                        | Needs to be slimmed down |
+| :rotating_light:    | galculator       |            | blocked on desktop content snap |   | Needs to be slimmed down |
 | :grey_question:     | gitter-im        |            |              |                        |       |
 | :grey_question:     | heroku           |            |              |                        |       |
 | :grey_question:     | hexchat          |            |              |                        |       |
@@ -26,7 +26,7 @@ The Snappy Playpen is a fun and research project, but we want the world to benef
 | :grey_question:     | jtiledownloader  | dplanella  |              |                        |       |
 | :grey_question:     | keepassx         |            |              |                        |       |
 | :grey_question:     | kpcli            |            |              |                        |       |
-| :rotating_light:    | leafpad          | dholbach   | Blocked on [1600238][1600238] and [1602728][1602728] |                    | Needs to be slimmed down |
+| :rotating_light:    | leafpad          | dholbach   | blocked on desktop content snap |    | Needs to be slimmed down |
 | :grey_question:     | minetest         |            |              |                        |       |
 | :grey_question:     | mirageos         |            |              |                        |       |
 | :email:             | moon-buggy       | sergiusens |              | [moon-buggy PR][mb-pr] |       |
@@ -45,11 +45,11 @@ The Snappy Playpen is a fun and research project, but we want the world to benef
 | :grey_question:     | smplayer         |            |              |                        |       |
 | :grey_question:     | tinyproxy        |            |              |                        |       |
 | :grey_question:     | tyrant-unleashed-optimizer|   |              |                        |       |
-| :rainbow:           | ubuntu-clock-app | dholbach   | can't use new launcher yet, blocked because of [bug 1600238](https://bugs.launchpad.net/snapcraft/+bug/1600238)  | [Clock tree][clock] |       |
+| :rainbow:           | ubuntu-clock-app | dholbach   | can't use new launcher yet  | [Clock tree][clock] |       |
 | :grey_question:     | ubuntukylin-icon-theme |      |              |                        |       |
 | :grey_question:     | vault            |            |              |                        |       |
 | :grey_question:     | vlc              | caldav     |              |                        |       |
-| :rainbow:             | wallpaperdownloader | egara   |              | [wallpaperdownloader][wp] |       |
+| :rainbow:           | wallpaperdownloader | egara   |              | [wallpaperdownloader][wp] |    |
 | :grey_question:     | youtube-dl       | caldav     |              |                        |       |
 
 [mb-pr]: https://github.com/seehuhn/moon-buggy/pull/2
@@ -58,8 +58,6 @@ The Snappy Playpen is a fun and research project, but we want the world to benef
 [qd]: https://github.com/FRC-Utilities/QDriverStation/blob/master/etc/deploy/linux/snapcraft/snapcraft.yaml
 [wp]: https://bitbucket.org/eloy_garcia_pca/wallpaperdownloader/src
 [qci]: https://github.com/stolowski/QComicBook/issues/20
-[1602728]: https://bugs.launchpad.net/snapcraft/+bug/1602728
-[1600238]: https://bugs.launchpad.net/snapcraft/+bug/1600238
 
 
 ### Status
