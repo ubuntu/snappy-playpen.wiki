@@ -11,6 +11,7 @@ The Snappy Playpen is a fun and research project, but we want the world to benef
 | :grey_question:     | click-parser     |            |              |                        |       |
 | :grey_question:     | cloudfoundry-cli |            |              |                        |       |
 | :grey_question:     | consul           |            |              |                        |       |
+| :grey_question:     | cuberite         | jamestait  |              |                        |       |
 | :grey_question:     | dcos-cli         |            |              |                        |       |
 | :grey_question:     | deis-workflow-cli|            |              |                        |       |
 | :grey_question:     | docker-compose   |            |              |                        |       |
