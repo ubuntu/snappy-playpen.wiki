@@ -26,6 +26,7 @@ The Snappy Playpen is a fun and research project, but we want the world to benef
 | :grey_question:     | imagemagick-stable|           |              |                        |       |
 | :grey_question:     | jtiledownloader  | dplanella  |              |                        |       |
 | :grey_question:     | keepassx         |            |              |                        |       |
+| :grey_question:     | kodi-stable      | dgmvecuador |             |                        |       |
 | :grey_question:     | kpcli            |            |              |                        |       |
 | :rotating_light:    | leafpad          | dholbach   | blocked on desktop content snap |    | Needs to be slimmed down |
 | :grey_question:     | minetest         |            |              |                        |       |
