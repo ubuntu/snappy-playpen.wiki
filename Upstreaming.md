@@ -37,7 +37,7 @@ The Snappy Playpen is a fun and research project, but we want the world to benef
 | :grey_question:     | openttd          |            |              |                        |       |
 | :grey_question:     | plank            | mhall119   |              |                        |       |
 | :grey_question:     | ps-mem           | popey      |              |                        |       |
-| :email:             | qcomicbook       | pstolowski |              | [qcomicbook issue][qci]|       |
+| :rainbow:           | qcomicbook       | pstolowski |              | [qcomicbook tree][qct] |       |
 | :rainbow:           | qdriverstation   | alex-spataru |            | [qdriverstation tree][qd] |    |
 | :rainbow:           | qownnotes        | pbek       |              | [qownnotes tree][qot]  |       |
 | :grey_question:     | residualvm       |            |              |                        |       |
@@ -59,7 +59,7 @@ The Snappy Playpen is a fun and research project, but we want the world to benef
 [clock]: http://bazaar.launchpad.net/~ubuntu-clock-dev/ubuntu-clock-app/trunk/view/head:/snapcraft.yaml
 [qd]: https://github.com/FRC-Utilities/QDriverStation/blob/master/etc/deploy/linux/snapcraft/snapcraft.yaml
 [wp]: https://bitbucket.org/eloy_garcia_pca/wallpaperdownloader/src
-[qci]: https://github.com/stolowski/QComicBook/issues/20
+[qct]: https://github.com/stolowski/QComicBook
 
 
 ### Status
