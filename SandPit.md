@@ -15,7 +15,7 @@ There are no hard and fast rules, here are just some thoughts:
 1. If you start working on improving somebody else's snap, feel free to point to your PR, repo, branch or pastebin once yours in a better shape. Send them a quick message!
 
 
-## Tracking our work
+## What's happening in the SandPit
 
 | App              | Who              | Status     | Link | Notes        |
 | ---------------- | ---------------- | ---------- | ---- | ------------ |
