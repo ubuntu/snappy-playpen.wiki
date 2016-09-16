@@ -20,7 +20,7 @@ There are no hard and fast rules, here are just some thoughts:
 | App              | Who              | Status     | Link | Notes        |
 | ---------------- | ---------------- | ---------- | ---- | ------------ |
 | [Artistic QR code](https://github.com/sylnsfar/qrcode) | dholbach | needs polish | [pastebin](http://paste.ubuntu.com/23154514/) | needs slimming down |
-|                  |                  |            |      |              |
+| [Mozilla Servo](https://github.com/servo/servo) | popey | Build fails  | [github](https://github.com/popey/servo-snap) | See [README](https://github.com/popey/servo-snap/blob/master/README.md) |
 |                  |                  |            |      |              |
 |                  |                  |            |      |              |
 |                  |                  |            |      |              |
