@@ -24,5 +24,5 @@ There are no hard and fast rules, here are just some thoughts:
 | [OpenShot](https://launchpad.net/openshot) | popey | Does not run | [github](https://github.com/popey/openshot-snap) | See [README](https://github.com/popey/openshot-snap/blob/master/README.md) |
 | [Digikam](https://www.digikam.org/) | sgclark | does not run | [github](https://github.com/snappy-packages/applications-digikam) |              |
 | Gimp             | wandrewkeech     | does not build | [github](https://github.com/wandrewkeech/snappy-playpen/tree/gimp-git/gimp-git) |              |
-|                  |                  |            |      |              |
+| [Sayonara](http://www.omgubuntu.co.uk/2016/09/sayonara-music-player-update-ppa) | dholbach | doesn't run yet| [pastebin](http://paste.ubuntu.com/23186743/) |              |
 |                  |                  |            |      |              |
