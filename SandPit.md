@@ -23,6 +23,6 @@ There are no hard and fast rules, here are just some thoughts:
 | [Mozilla Servo](https://github.com/servo/servo) | popey | Build fails  | [github](https://github.com/popey/servo-snap) | See [README](https://github.com/popey/servo-snap/blob/master/README.md) |
 | [OpenShot](https://launchpad.net/openshot) | popey | Build fails  | [github](https://github.com/popey/openshot-snap) | See [README](https://github.com/popey/openshot-snap/blob/master/README.md) |
 | [Digikam](https://www.digikam.org/) | sgclark | does not run | [github](https://github.com/snappy-packages/applications-digikam) |              |
-|                  |                  |            |      |              |
+| Gimp             | wandrewkeech     | does not build | [github](https://github.com/wandrewkeech/snappy-playpen/tree/gimp-git/gimp-git) |              |
 |                  |                  |            |      |              |
 |                  |                  |            |      |              |
