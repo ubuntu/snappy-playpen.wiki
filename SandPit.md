@@ -26,3 +26,4 @@ There are no hard and fast rules, here are just some thoughts:
 | Gimp             | wandrewkeech     | does not build | [github](https://github.com/wandrewkeech/snappy-playpen/tree/gimp-git/gimp-git) |              |
 | [Sayonara](http://www.omgubuntu.co.uk/2016/09/sayonara-music-player-update-ppa) | dholbach | doesn't run yet| [pastebin](http://paste.ubuntu.com/23186743/) |              |
 | [Instant.io](https://github.com/feross/instant.io) | popey | Build fails | [github](https://github.com/popey/instantio-snap) | See [README](https://github.com/popey/instantio-snap/blob/master/README.md) |
+| [Syncthing](https://github.com/syncthing/syncthing) | popey | Daemon doesn't start | [github](https://github.com/popey/syncthing-snap) | See [README](https://github.com/popey/syncthing-snap/blob/master/README.md) |
