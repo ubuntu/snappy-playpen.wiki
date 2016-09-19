@@ -20,6 +20,7 @@ There are no hard and fast rules, here are just some thoughts:
 | App              | Who              | Status     | Link | Notes        |
 | ---------------- | ---------------- | ---------- | ---- | ------------ |
 | [Artistic QR code](https://github.com/sylnsfar/qrcode) | dholbach | needs polish | [pastebin](http://paste.ubuntu.com/23154514/) | needs slimming down |
+| [Corebird](https://github.com/baedert/corebird) | diddledan | does not run | [diddledan/corebird-snap](https://github.com/diddledan/corebird-snap) | attempts to listen on it's dbus name are refused by strict confinement | 
 | [Mozilla Servo](https://github.com/servo/servo) | popey | Build fails  | [github](https://github.com/popey/servo-snap) | See [README](https://github.com/popey/servo-snap/blob/master/README.md) |
 | [OpenShot](https://launchpad.net/openshot) | popey | Does not run | [github](https://github.com/popey/openshot-snap) | See [README](https://github.com/popey/openshot-snap/blob/master/README.md) |
 | [Digikam](https://www.digikam.org/) | sgclark | does not run | [github](https://github.com/snappy-packages/applications-digikam) |              |
