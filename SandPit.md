@@ -27,3 +27,4 @@ There are no hard and fast rules, here are just some thoughts:
 | [Instant.io](https://github.com/feross/instant.io) | popey | Build fails | [github](https://github.com/popey/instantio-snap) | See [README](https://github.com/popey/instantio-snap/blob/master/README.md) |
 | [Syncthing](https://github.com/syncthing/syncthing) | popey | Daemon doesn't start | [github](https://github.com/popey/syncthing-snap) | See [README](https://github.com/popey/syncthing-snap/blob/master/README.md) |
 | [Sayonara](https://sayonara-player.com/) | popey | No audio | [github](https://github.com/popey/sayonara-snap) | See [README](https://github.com/popey/sayonara-snap/blob/master/README.md) |
+| [Bussard](https://gitlab.com/technomancy/bussard) | popey | No kb input | [github](https://github.com/popey/bussard-snap) | See [README](https://github.com/popey/bussard-snap/blob/master/README.md) |
