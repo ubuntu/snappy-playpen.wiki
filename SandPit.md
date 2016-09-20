@@ -26,6 +26,7 @@ There are no hard and fast rules, here are just some thoughts:
 | [Gimp](https://www.gimp.org)| wandrewkeech | Build Fails | [github](https://github.com/wandrewkeech/snappy-playpen/tree/gimp-git/gimp-git) | `libtool` problems. See [README](https://github.com/wandrewkeech/snappy-playpen/blob/gimp-git/gimp-git/README.md)|
 | [Instant.io](https://github.com/feross/instant.io) | popey | Build fails | [github](https://github.com/popey/instantio-snap) | See [README](https://github.com/popey/instantio-snap/blob/master/README.md) |
 | [Mozilla Servo](https://github.com/servo/servo) | popey | Build fails  | [github](https://github.com/popey/servo-snap) | See [README](https://github.com/popey/servo-snap/blob/master/README.md) |
+| Musique | dholbach | No music playback | [github](https://github.com/dholbach/musique/tree/add-snapcraft.yaml) | Check command line output |
 | [OpenShot](https://launchpad.net/openshot) | popey | Does not run | [github](https://github.com/popey/openshot-snap) | See [README](https://github.com/popey/openshot-snap/blob/master/README.md) |
 | [Sayonara](https://sayonara-player.com/) | popey | No audio | [github](https://github.com/popey/sayonara-snap) | See [README](https://github.com/popey/sayonara-snap/blob/master/README.md) |
 | [Syncthing](https://github.com/syncthing/syncthing) | popey | Daemon doesn't start | [github](https://github.com/popey/syncthing-snap) | See [README](https://github.com/popey/syncthing-snap/blob/master/README.md) |
