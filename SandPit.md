@@ -25,9 +25,10 @@ There are no hard and fast rules, here are just some thoughts:
 | [Digikam](https://www.digikam.org/) | sgclark | does not run | [github](https://github.com/snappy-packages/applications-digikam) |              |
 | [Gimp](https://www.gimp.org)| wandrewkeech | Build Fails | [github](https://github.com/wandrewkeech/snappy-playpen/tree/gimp-git/gimp-git) | `libtool` problems. See [README](https://github.com/wandrewkeech/snappy-playpen/blob/gimp-git/gimp-git/README.md)|
 | [Instant.io](https://github.com/feross/instant.io) | popey | Build fails | [github](https://github.com/popey/instantio-snap) | See [README](https://github.com/popey/instantio-snap/blob/master/README.md) |
+| [Keybase](https://keybase.io/) | elopio | Works in devmode | [github](https://github.com/elopio/client/tree/snapcraft) | See [testing and status](https://gist.github.com/elopio/9a7869ca4f2d642b503e074478db4e37) |
 | [Mozilla Servo](https://github.com/servo/servo) | popey | Build fails  | [github](https://github.com/popey/servo-snap) | See [README](https://github.com/popey/servo-snap/blob/master/README.md) |
 | Musique | dholbach | No music playback | [github](https://github.com/dholbach/musique/tree/add-snapcraft.yaml) | Check command line output |
 | [OpenShot](https://launchpad.net/openshot) | popey | Does not run | [github](https://github.com/popey/openshot-snap) | See [README](https://github.com/popey/openshot-snap/blob/master/README.md) |
 | [Sayonara](https://sayonara-player.com/) | popey | No audio | [github](https://github.com/popey/sayonara-snap) | See [README](https://github.com/popey/sayonara-snap/blob/master/README.md) |
 | [Syncthing](https://github.com/syncthing/syncthing) | popey | Daemon doesn't start | [github](https://github.com/popey/syncthing-snap) | See [README](https://github.com/popey/syncthing-snap/blob/master/README.md) |
-| [Trojitá](http://trojita.flaska.net/) | elopio | Works in devmode | [github](https://github.com/elopio/trojita/tree/snapcraft) | See [Testing and status](https://gist.github.com/elopio/c2e93a4ea03d76af64a5a11ca11479b4) |
+| [Trojitá](http://trojita.flaska.net/) | elopio | Works in devmode | [github](https://github.com/elopio/trojita/tree/snapcraft) | See [testing and status](https://gist.github.com/elopio/c2e93a4ea03d76af64a5a11ca11479b4) |
