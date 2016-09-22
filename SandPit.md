@@ -35,3 +35,4 @@ There are no hard and fast rules, here are just some thoughts:
 | [Syncthing](https://github.com/syncthing/syncthing) | popey | Daemon doesn't start | [github](https://github.com/popey/syncthing-snap) | See [README](https://github.com/popey/syncthing-snap/blob/master/README.md) |
 | [runc](https://runc.io/) | elopio | Doesn't run containers | [github](https://github.com/elopio/runc/tree/snapcraft) | See [testing and status](https://gist.github.com/elopio/30356b6df2969c64a41d6ad71c0f8cce) |
 | [Trojitá](http://trojita.flaska.net/) | elopio | Works in devmode | [github](https://github.com/elopio/trojita/tree/snapcraft) | See [testing and status](https://gist.github.com/elopio/c2e93a4ea03d76af64a5a11ca11479b4) |
+| [openHAB](http://www.openhab.org) | caldav | Doesn't run | [github](https://github.com/caldav/openhab-snap) | Java paths issue in karaf |
