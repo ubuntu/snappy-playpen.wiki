@@ -26,6 +26,7 @@ There are no hard and fast rules, here are just some thoughts:
 | [Digikam](https://www.digikam.org/) | sgclark | does not run | [github](https://github.com/snappy-packages/applications-digikam) |              |
 | [Gimp](https://www.gimp.org)| wandrewkeech | Build Fails | [github](https://github.com/wandrewkeech/snappy-playpen/tree/gimp-git/gimp-git) | `libtool` problems. See [README](https://github.com/wandrewkeech/snappy-playpen/blob/gimp-git/gimp-git/README.md)|
 | [Instant.io](https://github.com/feross/instant.io) | popey | Build fails | [github](https://github.com/popey/instantio-snap) | See [README](https://github.com/popey/instantio-snap/blob/master/README.md) |
+| [IPFS](https://ipfs.io/) | elopio | The daemon starts with strict confinement | [github](https://github.com/elopio/go-ipfs/tree/snapcraft) | Needs testing |
 | [Keybase](https://keybase.io/) | elopio | Works in devmode | [github](https://github.com/elopio/client/tree/snapcraft) | See [testing and status](https://gist.github.com/elopio/9a7869ca4f2d642b503e074478db4e37) |
 | [Mozilla Servo](https://github.com/servo/servo) | popey | Build fails  | [github](https://github.com/popey/servo-snap) | See [README](https://github.com/popey/servo-snap/blob/master/README.md) |
 | Musique | dholbach | No music playback | [github](https://github.com/dholbach/musique/tree/add-snapcraft.yaml) | Check command line output |
