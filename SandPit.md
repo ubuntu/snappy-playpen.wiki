@@ -29,6 +29,7 @@ There are no hard and fast rules, here are just some thoughts:
 | [Keybase](https://keybase.io/) | elopio | Works in devmode | [github](https://github.com/elopio/client/tree/snapcraft) | See [testing and status](https://gist.github.com/elopio/9a7869ca4f2d642b503e074478db4e37) |
 | [Mozilla Servo](https://github.com/servo/servo) | popey | Build fails  | [github](https://github.com/popey/servo-snap) | See [README](https://github.com/popey/servo-snap/blob/master/README.md) |
 | Musique | dholbach | No music playback | [github](https://github.com/dholbach/musique/tree/add-snapcraft.yaml) | Check command line output |
+| [OpenBazaar](https://openbazaar.org/) daemon | elopio | The server starts in strict confinement | [github](https://github.com/elopio/openbazaar-go) | Needs testing |
 | [OpenShot](https://launchpad.net/openshot) | popey | Does not run | [github](https://github.com/popey/openshot-snap) | See [README](https://github.com/popey/openshot-snap/blob/master/README.md) |
 | [Sayonara](https://sayonara-player.com/) | popey | No audio | [github](https://github.com/popey/sayonara-snap) | See [README](https://github.com/popey/sayonara-snap/blob/master/README.md) |
 | [Syncthing](https://github.com/syncthing/syncthing) | popey | Daemon doesn't start | [github](https://github.com/popey/syncthing-snap) | See [README](https://github.com/popey/syncthing-snap/blob/master/README.md) |
