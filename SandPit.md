@@ -21,7 +21,7 @@ There are no hard and fast rules, here are just some thoughts:
 | ---------------- | ---------------- | ---------- | ---- | ------------ |
 | [Artistic QR code](https://github.com/sylnsfar/qrcode) | dholbach | needs polish | [pastebin](http://paste.ubuntu.com/23154514/) | needs slimming down |
 | [Bussard](https://gitlab.com/technomancy/bussard) | popey | No kb input | [github](https://github.com/popey/bussard-snap) | See [README](https://github.com/popey/bussard-snap/blob/master/README.md) |
-| [Cargo](https://creates.io) | elopio | Needs to access rustc | [github](https://github.com/elopio/cargo/tree/snapcraft) | See [testing and status](https://gist.github.com/elopio/67e03ed41d950aeec04003253f09fee7) |
+| [Cargo](https://crates.io) | elopio | Needs to access rustc | [github](https://github.com/elopio/cargo/tree/snapcraft) | See [testing and status](https://gist.github.com/elopio/67e03ed41d950aeec04003253f09fee7) |
 | [Corebird](https://github.com/baedert/corebird) | diddledan | does not run | [diddledan/corebird-snap](https://github.com/diddledan/corebird-snap) | attempts to listen on it's dbus name are refused by strict confinement |
 | [Digikam](https://www.digikam.org/) | sgclark | does not run | [github](https://github.com/snappy-packages/applications-digikam) |              |
 | [Gimp](https://www.gimp.org)| wandrewkeech | Build Fails | [github](https://github.com/wandrewkeech/snappy-playpen/tree/gimp-git/gimp-git) | `libtool` problems. See [README](https://github.com/wandrewkeech/snappy-playpen/blob/gimp-git/gimp-git/README.md)|
