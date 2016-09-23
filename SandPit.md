@@ -32,7 +32,7 @@ There are no hard and fast rules, here are just some thoughts:
 | [Keybase](https://keybase.io/) | elopio | Works in devmode | [github](https://github.com/elopio/client/tree/snapcraft) | See [testing and status](https://gist.github.com/elopio/9a7869ca4f2d642b503e074478db4e37) |
 | [Mozilla Servo](https://github.com/servo/servo) | popey | Build fails  | [github](https://github.com/popey/servo-snap) | See [README](https://github.com/popey/servo-snap/blob/master/README.md) |
 | Musique | dholbach | No music playback | [github](https://github.com/dholbach/musique/tree/add-snapcraft.yaml) | Check command line output |
-| [OpenBazaar](https://openbazaar.org/) | elopio | The server starts in strict confinement, the desktop is work in progress | [daemon](https://github.com/elopio/openbazaar-go), [desktop](https://github.com/elopio/openbazaar-desktop/blob/snapcraft/snapcraft.yaml) | Needs testing |
+| [OpenBazaar](https://openbazaar.org/) | elopio | The server starts in strict confinement, the desktop does not start | [daemon](https://github.com/elopio/openbazaar-go), [desktop](https://github.com/elopio/openbazaar-desktop/blob/snapcraft/snapcraft.yaml) | Needs testing |
 | [openHAB](http://www.openhab.org) | caldav | Doesn't run | [github](https://github.com/caldav/openhab-snap) | Java paths issue in karaf |
 | [OpenShot](https://launchpad.net/openshot) | popey | Does not run | [github](https://github.com/popey/openshot-snap) | See [README](https://github.com/popey/openshot-snap/blob/master/README.md) |
 | [Sayonara](https://sayonara-player.com/) | popey | No audio | [github](https://github.com/popey/sayonara-snap) | See [README](https://github.com/popey/sayonara-snap/blob/master/README.md) |
