@@ -26,6 +26,7 @@ There are no hard and fast rules, here are just some thoughts:
 | [Digikam](https://www.digikam.org/) | sgclark | does not run | [github](https://github.com/snappy-packages/applications-digikam) |              |
 | [Gimp](https://www.gimp.org) | wandrewkeech | Build Fails | [github](https://github.com/wandrewkeech/snappy-playpen/tree/gimp-git/gimp-git) | `libtool` problems. See [README](https://github.com/wandrewkeech/snappy-playpen/blob/gimp-git/gimp-git/README.md)|
 | [htop](http://hisham.hm/htop/) | elopio | Works in devmode | [github](https://github.com/elopio/htop/tree/snapcraft) | Needs many many interfaces to be strict |
+| [InfluxDB](https://github.com/influxdata/influxdb) | dholbach | Works in devmode | [github](https://github.com/dholbach/influxdb-snap) | Needs to use custom config file with new db location |
 | [Instant.io](https://github.com/feross/instant.io) | popey | Build fails | [github](https://github.com/popey/instantio-snap) | See [README](https://github.com/popey/instantio-snap/blob/master/README.md) |
 | [IPFS](https://ipfs.io/) | elopio | The daemon starts with strict confinement | [github](https://github.com/elopio/go-ipfs/tree/snapcraft) | Needs testing |
 | [Keybase](https://keybase.io/) | elopio | Works in devmode | [github](https://github.com/elopio/client/tree/snapcraft) | See [testing and status](https://gist.github.com/elopio/9a7869ca4f2d642b503e074478db4e37) |
