@@ -40,4 +40,5 @@ There are no hard and fast rules, here are just some thoughts:
 | [runc](https://runc.io/) | elopio | Doesn't run containers | [github](https://github.com/elopio/runc/tree/snapcraft) | See [testing and status](https://gist.github.com/elopio/30356b6df2969c64a41d6ad71c0f8cce) |
 | [rust](https://www.rust-lang.org/) | elopio | Build fails because of https://github.com/rust-lang/rust/issues/36451 | [github](https://github.com/elopio/rust/tree/snapcraft) | Blocked |
 | [Telegram CLI](https://github.com/vysheng/tg) | elopio | Sent upstream PR | [github](https://github.com/elopio/tg/tree/snapcraft) | | 
+| [Transmissionbt](http://transmissionbt.com/) | oparoz| Works in devmode | [github](https://github.com/oparoz/transmissionbt-snap) | The snap is blocked in strict mode because of [bug #1626359](https://bugs.launchpad.net/snappy/+bug/1626359) |
 | [Trojitá](http://trojita.flaska.net/) | elopio | Works in devmode | [github](https://github.com/elopio/trojita/tree/snapcraft) | See [testing and status](https://gist.github.com/elopio/c2e93a4ea03d76af64a5a11ca11479b4) |
