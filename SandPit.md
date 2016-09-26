@@ -24,6 +24,7 @@ There are no hard and fast rules, here are just some thoughts:
 | [Cargo](https://crates.io) | elopio | Needs to access rustc | [github](https://github.com/elopio/cargo/tree/snapcraft) | See [testing and status](https://gist.github.com/elopio/67e03ed41d950aeec04003253f09fee7) |
 | [Corebird](https://github.com/baedert/corebird) | diddledan | works in devmode; cannot load gstreamer plugins | [diddledan/corebird-snap](https://github.com/diddledan/corebird-snap) | attempts to listen on it's dbus name are refused by strict confinement |
 | [Digikam](https://www.digikam.org/) | sgclark | does not run | [github](https://github.com/snappy-packages/applications-digikam) |              |
+| [Erlang](http://www.erlang.org/) | elopio | Works with a patch in the installation script | [github](https://github.com/elopio/otp/tree/snapcraft) | This is useful as a part, but it requires a custom plugin to build. That is not allowed by design. |
 | [Gimp](https://www.gimp.org) | wandrewkeech | Build Fails | [github](https://github.com/wandrewkeech/snappy-playpen/tree/gimp-git/gimp-git) | `libtool` problems. See [README](https://github.com/wandrewkeech/snappy-playpen/blob/gimp-git/gimp-git/README.md)|
 | [htop](http://hisham.hm/htop/) | elopio | Works in devmode | [github](https://github.com/elopio/htop/tree/snapcraft) | Needs many many interfaces to be strict |
 | [InfluxDB](https://github.com/influxdata/influxdb) | dholbach | Works in devmode | [github](https://github.com/dholbach/influxdb-snap) | Needs to use custom config file with new db location |
