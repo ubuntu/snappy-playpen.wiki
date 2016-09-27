@@ -1,4 +1,4 @@
-# Snappy Playpen SandPit
+# Snappy Playpen Sandpit
 
 The Snappy Playpen is among other things a collection of well-working examples, best-practices and showcase of what `snapcraft` and friends can do. In this sandpit section of the playpen we want to take a less structured approach and expect less polish. Here we want to get everyone to experiment on their favourite pieces of software and collaborate.
 
