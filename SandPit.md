@@ -32,6 +32,7 @@ There are no hard and fast rules, here are just some thoughts:
 | [Instant.io](https://github.com/feross/instant.io) | popey | Build fails | [github](https://github.com/popey/instantio-snap) | See [README](https://github.com/popey/instantio-snap/blob/master/README.md) |
 | [IPFS](https://ipfs.io/) | elopio | The daemon starts with strict confinement | [github](https://github.com/elopio/go-ipfs/tree/snapcraft) | Needs testing |
 | [Keybase](https://keybase.io/) | elopio | Works in devmode | [github](https://github.com/elopio/client/tree/snapcraft) | See [testing and status](https://gist.github.com/elopio/9a7869ca4f2d642b503e074478db4e37) |
+| [Mapbox Studio Classic](https://github.com/mapbox/mapbox-studio-classic) | elopio | Can't start as a daemon, and can't create maps | [github](https://github.com/elopio/mapbox-studio-classic/tree/snapcraft) | See [testing and status](https://gist.github.com/elopio/d4e84e0d921151a68445a15d8dbc6ced) |
 | [Mozilla Servo](https://github.com/servo/servo) | popey | Build fails  | [github](https://github.com/popey/servo-snap) | See [README](https://github.com/popey/servo-snap/blob/master/README.md) |
 | Musique | dholbach | No music playback | [github](https://github.com/dholbach/musique/tree/add-snapcraft.yaml) | Check command line output |
 | [OpenBazaar](https://openbazaar.org/) | elopio | The server starts in strict confinement, the desktop does not start | [daemon](https://github.com/elopio/openbazaar-go), [desktop](https://github.com/elopio/openbazaar-desktop/blob/snapcraft/snapcraft.yaml) | Needs testing |
