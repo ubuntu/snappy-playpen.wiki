@@ -19,6 +19,7 @@ There are no hard and fast rules, here are just some thoughts:
 
 | App              | Who              | Status     | Link | Notes        |
 | ---------------- | ---------------- | ---------- | ---- | ------------ |
+| [Agave](http://home.gna.org/colorscheme/) | la_juyis | doesn't build | [github](https://github.com/jpalandri/snappy-playpen/tree/master/agave) | make fails with no obvious error (for me) | 
 | [Artistic QR code](https://github.com/sylnsfar/qrcode) | dholbach | needs polish | [pastebin](http://paste.ubuntu.com/23154514/) | needs slimming down |
 | [Bussard](https://gitlab.com/technomancy/bussard) | popey | No kb input | [github](https://github.com/popey/bussard-snap) | See [README](https://github.com/popey/bussard-snap/blob/master/README.md) |
 | [Cargo](https://crates.io) | elopio | Needs to access rustc | [github](https://github.com/elopio/cargo/tree/snapcraft) | See [testing and status](https://gist.github.com/elopio/67e03ed41d950aeec04003253f09fee7) |
