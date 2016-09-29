@@ -43,6 +43,7 @@ There are no hard and fast rules, here are just some thoughts:
 | [OpenBazaar](https://openbazaar.org/) | elopio | The server starts in strict confinement, the desktop does not start | [daemon](https://github.com/elopio/openbazaar-go), [desktop](https://github.com/elopio/openbazaar-desktop/blob/snapcraft/snapcraft.yaml) | Needs testing |
 | [openHAB](http://www.openhab.org) | caldav | Doesn't run | [github](https://github.com/caldav/openhab-snap) | Java paths issue in karaf |
 | [OpenShot](https://launchpad.net/openshot) | popey | Does not run | [github](https://github.com/popey/openshot-snap) | See [README](https://github.com/popey/openshot-snap/blob/master/README.md) |
+| [QGIS](http://qgis.org/) | elopio | Crashes on run | [github](https://github.com/elopio/QGIS/tree/snapcraft) | |
 | [Rainbowstream](http://www.rainbowstream.org/) | elopio | Does not build | [github](https://github.com/elopio/rainbowstream/tree/snapcraft) | Blocked by [bug #1628257](https://bugs.launchpad.net/snapcraft/+bug/1628257) |
 | [Sayonara](https://sayonara-player.com/) | popey | No audio | [github](https://github.com/popey/sayonara-snap) | See [README](https://github.com/popey/sayonara-snap/blob/master/README.md) |
 | [Syncthing](https://github.com/syncthing/syncthing) | popey | Daemon doesn't start | [github](https://github.com/popey/syncthing-snap) | See [README](https://github.com/popey/syncthing-snap/blob/master/README.md) |
