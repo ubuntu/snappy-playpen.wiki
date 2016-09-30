@@ -31,6 +31,7 @@ The Snappy Playpen is a fun and research project, but we want the world to benef
 | :rotating_light:    | leafpad          | dholbach   | blocked on desktop content snap |    | Needs to be slimmed down |
 | :grey_question:     | minetest         |            |              |                        |       |
 | :grey_question:     | mirageos         |            |              |                        |       |
+| :rainbow:           | metalsmith       | elopio     |              | [metalsmith]           |       |
 | :email:             | moon-buggy       | sergiusens |              | [moon-buggy PR][mb-pr] |       |
 | :grey_question:     | mpv              |            |              |                        |       |
 | :grey_question:     | openjdk-demo     |            |              |                        |       |
@@ -54,12 +55,13 @@ The Snappy Playpen is a fun and research project, but we want the world to benef
 | :rainbow:           | wallpaperdownloader | egara   |              | [wallpaperdownloader][wp] |    |
 | :grey_question:     | youtube-dl       | caldav     |              |                        |       |
 
-[mb-pr]: https://github.com/seehuhn/moon-buggy/pull/2
-[qot]: https://github.com/pbek/QOwnNotes/tree/develop/build-systems/snap/snapcraft
 [clock]: http://bazaar.launchpad.net/~ubuntu-clock-dev/ubuntu-clock-app/trunk/view/head:/snapcraft.yaml
-[qd]: https://github.com/FRC-Utilities/QDriverStation/blob/master/etc/deploy/linux/snapcraft/snapcraft.yaml
-[wp]: https://bitbucket.org/eloy_garcia_pca/wallpaperdownloader/src
+[mb-pr]: https://github.com/seehuhn/moon-buggy/pull/2
+[metalsmith]: https://github.com/metalsmith/metalsmith/blob/master/snapcraft.yaml
 [qct]: https://github.com/stolowski/QComicBook
+[qd]: https://github.com/FRC-Utilities/QDriverStation/blob/master/etc/deploy/linux/snapcraft/snapcraft.yaml
+[qot]: https://github.com/pbek/QOwnNotes/tree/develop/build-systems/snap/snapcraft
+[wp]: https://bitbucket.org/eloy_garcia_pca/wallpaperdownloader/src
 
 
 ### Status
