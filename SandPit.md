@@ -23,7 +23,7 @@ There are no hard and fast rules, here are just some thoughts:
 | [Artistic QR code](https://github.com/sylnsfar/qrcode) | dholbach | needs polish | [pastebin](http://paste.ubuntu.com/23154514/) | needs slimming down |
 | [Bussard](https://gitlab.com/technomancy/bussard) | popey | No kb input | [github](https://github.com/popey/bussard-snap) | See [README](https://github.com/popey/bussard-snap/blob/master/README.md) |
 | [Cargo](https://crates.io) | elopio | Needs to access rustc | [github](https://github.com/elopio/cargo/tree/snapcraft) | See [testing and status](https://gist.github.com/elopio/67e03ed41d950aeec04003253f09fee7) |
-| [Corebird](https://github.com/baedert/corebird) | diddledan | works in devmode; cannot load gstreamer plugins | [diddledan/corebird-snap](https://github.com/diddledan/corebird-snap) | attempts to listen on it's dbus name are refused by strict confinement |
+| [Corebird](https://github.com/baedert/corebird) | diddledan | works in devmode; cannot load gstreamer plugins | [github](https://github.com/diddledan/corebird-snap) | attempts to listen on it's dbus name are refused by strict confinement |
 | [Digikam](https://www.digikam.org/) | sgclark | does not run | [github](https://github.com/snappy-packages/applications-digikam) |              |
 | [ejabberd](https://www.ejabberd.im/) | jamestait | Works with a patch in the README | [github](https://github.com/jamestait/snappy-playpen/tree/ejabberd/ejabberd) | Just needs some patches to paths in the scripts. |
 | [Erlang](http://www.erlang.org/) | elopio | Works with a patch in the installation script | [github](https://github.com/elopio/otp/tree/snapcraft) | This is useful as a part, but it requires a custom plugin to build. That is not allowed by design. |
