@@ -45,6 +45,7 @@ There are no hard and fast rules, here are just some thoughts:
 | [openHAB](http://www.openhab.org) | caldav | Doesn't run | [github](https://github.com/caldav/openhab-snap) | Java paths issue in karaf |
 | [OpenShot](https://launchpad.net/openshot) | popey | Does not run | [github](https://github.com/popey/openshot-snap) | See [README](https://github.com/popey/openshot-snap/blob/master/README.md) |
 | [QGIS](http://qgis.org/) | elopio | [PR sent upstream](https://github.com/qgis/QGIS/pull/3545) | [github](https://github.com/elopio/QGIS/tree/snapcraft) | Needs testing. There are errors when launching because of sip and sqlite |
+| [quassel-webserver](https://github.com/magne4000/quassel-webserver) | elopio | Does not connect to the network | [github](https://github.com/elopio/quassel-webserver/tree/snapcraft) | See [testing and status](https://gist.github.com/elopio/e8a5214aa89a320ebd505b5dc184e2df) |
 | [Rainbowstream](http://www.rainbowstream.org/) | elopio | Does not build | [github](https://github.com/elopio/rainbowstream/tree/snapcraft) | Blocked by [bug #1628257](https://bugs.launchpad.net/snapcraft/+bug/1628257) |
 | [Sayonara](https://sayonara-player.com/) | popey | No audio | [github](https://github.com/popey/sayonara-snap) | See [README](https://github.com/popey/sayonara-snap/blob/master/README.md) |
 | [Syncthing](https://github.com/syncthing/syncthing) | popey | Daemon doesn't start | [github](https://github.com/popey/syncthing-snap) | See [README](https://github.com/popey/syncthing-snap/blob/master/README.md) |
