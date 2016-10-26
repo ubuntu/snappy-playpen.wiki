@@ -20,6 +20,7 @@ There are no hard and fast rules, here are just some thoughts:
 | App              | Who              | Status     | Link | Notes        |
 | ---------------- | ---------------- | ---------- | ---- | ------------ |
 | [Agave](http://home.gna.org/colorscheme/) | la_juyis | doesn't build | [github](https://github.com/jpalandri/snappy-playpen/tree/master/agave) | make fails with no obvious error (for me) | 
+| [Ardour](https://ardour.org) | elopio | Fails to launch | [github](https://github.com/elopio/snappy-playpen/blob/ardour/ardour/snapcraft.yaml) | /usr/local/lib/ardour5/ardour-5.4.229: not found |
 | [Artistic QR code](https://github.com/sylnsfar/qrcode) | dholbach | needs polish | [pastebin](http://paste.ubuntu.com/23154514/) | needs slimming down |
 | [augur](https://www.augur.net/) | elopio | Blocked by [bug #1633298](https://bugs.launchpad.net/snapcraft/+bug/1633298) | [github](https://github.com/elopio/augur/tree/snapcraft) | |
 | [Bussard](https://gitlab.com/technomancy/bussard) | popey | No kb input | [github](https://github.com/popey/bussard-snap) | See [README](https://github.com/popey/bussard-snap/blob/master/README.md) |
