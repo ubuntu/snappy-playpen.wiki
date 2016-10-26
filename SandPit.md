@@ -26,7 +26,7 @@ There are no hard and fast rules, here are just some thoughts:
 | [Cargo](https://crates.io) | elopio | Needs to access rustc | [github](https://github.com/elopio/cargo/tree/snapcraft) | See [testing and status](https://gist.github.com/elopio/67e03ed41d950aeec04003253f09fee7) |
 | [Corebird](https://github.com/baedert/corebird) | diddledan | works in devmode; cannot load gstreamer plugins | [github](https://github.com/diddledan/corebird-snap) | attempts to listen on it's dbus name are refused by strict confinement |
 | [Digikam](https://www.digikam.org/) | sgclark | does not run | [github](https://github.com/snappy-packages/applications-digikam) |              |
-| [Dracnmap](https://github.com/Screetsec/Dracnmap) | elopio | Blocked by [bug #1633289](https://bugs.launchpad.net/snappy/+bug/1633289) | [github](https://github.com/elopio/Dracnmap/tree/snapcraft) | Needs root to run |
+| [Dracnmap](https://github.com/Screetsec/Dracnmap) | elopio | Unblocked, needs more work | [github](https://github.com/elopio/Dracnmap/tree/snapcraft) | Needs root to run |
 | [ejabberd](https://www.ejabberd.im/) | jamestait | Works with a patch in the README | [github](https://github.com/jamestait/snappy-playpen/tree/ejabberd/ejabberd) | Just needs some patches to paths in the scripts. |
 | [Erlang](http://www.erlang.org/) | elopio | Works with a patch in the installation script | [github](https://github.com/elopio/otp/tree/snapcraft) | This is useful as a part, but it requires a custom plugin to build. That is not allowed by design. |
 | [fastText](https://research.facebook.com/blog/fasttext/) | elopio | The snap builds and runs | [github](https://github.com/elopio/fastText/tree/snapcraft) | Needs testing |
