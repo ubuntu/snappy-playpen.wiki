@@ -30,6 +30,7 @@ There are no hard and fast rules, here are just some thoughts:
 | [Dracnmap](https://github.com/Screetsec/Dracnmap) | elopio | Unblocked, needs more work | [github](https://github.com/elopio/Dracnmap/tree/snapcraft) | Needs root to run |
 | [ejabberd](https://www.ejabberd.im/) | jamestait | Works with a patch in the README | [github](https://github.com/jamestait/snappy-playpen/tree/ejabberd/ejabberd) | Just needs some patches to paths in the scripts. |
 | [Erlang](http://www.erlang.org/) | elopio | Works with a patch in the installation script | [github](https://github.com/elopio/otp/tree/snapcraft) | This is useful as a part, but it requires a custom plugin to build. That is not allowed by design. |
+| [Errbot](http://errbot.io) | elopio | The snap builds and runs | [github](https://github.com/elopio/errbot/tree/snapcraft) | Needs testing |
 | [fastText](https://research.facebook.com/blog/fasttext/) | elopio | The snap builds and runs | [github](https://github.com/elopio/fastText/tree/snapcraft) | Needs testing |
 | [Ghost](https://ghost.org) | dholbach | daemon does not start | [github](https://github.com/dholbach/Ghost/tree/initial-snap) | [confinement issues](http://paste.ubuntu.com/23255219/) |
 | [Gimp](https://www.gimp.org) | wandrewkeech | Build Fails | [github](https://github.com/wandrewkeech/snappy-playpen/tree/gimp-git/gimp-git) | `GEGL` build problem (progress!). See [README](https://github.com/wandrewkeech/snappy-playpen/blob/gimp-git/gimp-git/README.md)|
